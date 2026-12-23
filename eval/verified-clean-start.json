@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-13",
+  "checks": {
+    "/api/v1/health": 200,
+    "/api/v1/ready": 200,
+    "/api/v1/capabilities": 200,
+    "/docs": 200,
+    "/": 200
+  },
+  "fresh_database": true,
+  "external_api_calls": false,
+  "greeting_has_answer": true,
+  "policy_citation_count": 1
+}

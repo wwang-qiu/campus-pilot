@@ -1,0 +1,8 @@
+{
+  "name": "affairs_handling",
+  "description": "校园事务办理：报修、维修进度与后勤事项跟进",
+  "triggers": ["报修", "报修进度", "维修进度", "宿舍报修"],
+  "intent": "campus_affairs",
+  "steps": ["查询单据状态", "解释当前环节", "给出下一步建议"],
+  "tools": ["create_repair_ticket", "get_repair_ticket", "search_knowledge", "escalate_to_human"]
+}

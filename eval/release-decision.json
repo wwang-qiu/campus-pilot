@@ -1,0 +1,14 @@
+{
+  "decision": "reject development-selected ranking candidate; retain pre-existing RRF plus Cross-Encoder defaults",
+  "reason": "The frozen candidate regressed on the holdout: P@1 44/48 versus legacy 45/48; R@3 0.9479166667 versus 0.9791666667.",
+  "no_retuning_after_holdout": true,
+  "candidate_config_file": "eval/retrieval-selected.json",
+  "default_runtime": {
+    "rrf_lexical_weight": 1.0,
+    "rrf_dense_weight": 1.0,
+    "rerank_prior_weight": 0.0,
+    "retrieval_distinct_documents": false,
+    "retrieval_candidate_k": 8
+  },
+  "scope": "Safety gate rejected a changed ranking policy. The old production policy was not tuned on this holdout. New options remain available for a future experiment using a new holdout."
+}

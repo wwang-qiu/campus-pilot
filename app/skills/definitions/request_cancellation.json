@@ -1,0 +1,8 @@
+{
+  "name": "request_cancellation",
+  "description": "退课与申请撤销处理：确认单号、校验归属后撤销",
+  "triggers": ["退课", "撤销申请", "取消申请", "退掉"],
+  "intent": "transactional",
+  "steps": ["确认申请单号", "校验归属与状态", "执行撤销并回执"],
+  "tools": ["create_certificate_request", "get_certificate_request", "cancel_request", "search_knowledge"]
+}

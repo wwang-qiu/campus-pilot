@@ -1,0 +1,6431 @@
+{
+  "environment": {
+    "chunk_count": 232,
+    "document_count": 36,
+    "corpus_sha256": "b717f0deb141926856836a9cbc4875deeda785d5a7b02c71decf5d2bee239693",
+    "embedding": "BAAI/bge-base-zh-v1.5",
+    "reranker": "BAAI/bge-reranker-base",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "max_length": 512
+  },
+  "trials": [
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.25,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8018713450292397,
+      "n": 57,
+      "precision_at_1": 0.7368421052631579,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8514619883040936
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.25,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8018713450292397,
+      "n": 57,
+      "precision_at_1": 0.7368421052631579,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8514619883040936
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.5,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.834795321637427,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8391812865497077,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.881578947368421
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.5,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.835497076023392,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8391812865497077,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8850877192982457
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.75,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8357894736842106,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.880701754385965
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.75,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8364912280701755,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8842105263157894
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.9,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8415204678362573,
+      "n": 57,
+      "precision_at_1": 0.8245614035087719,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8859649122807017
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 0.9,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8429239766081872,
+      "n": 57,
+      "precision_at_1": 0.8245614035087719,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8929824561403509
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 1.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8415204678362573,
+      "n": 57,
+      "precision_at_1": 0.8245614035087719,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8859649122807017
+    },
+    {
+      "config": {
+        "lexical_weight": 0.0,
+        "prior_weight": 1.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8429239766081872,
+      "n": 57,
+      "precision_at_1": 0.8245614035087719,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8929824561403509
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.25,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7930994152046783,
+      "n": 57,
+      "precision_at_1": 0.7192982456140351,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8426900584795322
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.25,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7930994152046783,
+      "n": 57,
+      "precision_at_1": 0.7192982456140351,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8426900584795322
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.5,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8230994152046784,
+      "n": 57,
+      "precision_at_1": 0.7894736842105263,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8698830409356726
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.5,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8238011695906433,
+      "n": 57,
+      "precision_at_1": 0.7894736842105263,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.873391812865497
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.75,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8226315789473685,
+      "n": 57,
+      "precision_at_1": 0.7894736842105263,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8675438596491228
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.75,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8233333333333334,
+      "n": 57,
+      "precision_at_1": 0.7894736842105263,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8710526315789473
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.9,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8318713450292398,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8728070175438597
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 0.9,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8332748538011696,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8798245614035087
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 1.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8318713450292398,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8728070175438597
+    },
+    {
+      "config": {
+        "lexical_weight": 0.05,
+        "prior_weight": 1.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8332748538011696,
+      "n": 57,
+      "precision_at_1": 0.8070175438596491,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8798245614035087
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.25,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7755555555555556,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8251461988304093
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.25,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7755555555555556,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8251461988304093
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.5,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8043859649122809,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8523391812865497
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.5,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8050877192982457,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8558479532163742
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.75,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8050877192982457,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8500000000000001
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.75,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8057894736842106,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.9,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.802046783625731,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8464912280701754
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 0.9,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8034502923976609,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 1.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.802046783625731,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8464912280701754
+    },
+    {
+      "config": {
+        "lexical_weight": 0.15,
+        "prior_weight": 1.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8034502923976609,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7786549707602339,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8508771929824561,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8230994152046783
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.25,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7755555555555556,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8251461988304093
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.25,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7755555555555556,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8421052631578947,
+      "hit_at_3": 0.9649122807017544,
+      "mrr": 0.8251461988304093
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.5,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8043859649122809,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8523391812865497
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.5,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8050877192982457,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8558479532163742
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.75,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.8050877192982457,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8500000000000001
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.75,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8057894736842106,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.8333333333333334,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.9,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.802046783625731,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8464912280701754
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 0.9,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8034502923976609,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 1.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.802046783625731,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8464912280701754
+    },
+    {
+      "config": {
+        "lexical_weight": 0.3,
+        "prior_weight": 1.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.8034502923976609,
+      "n": 57,
+      "precision_at_1": 0.7543859649122807,
+      "recall_at_3": 0.827485380116959,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8535087719298246
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7333333333333334,
+      "n": 57,
+      "precision_at_1": 0.6140350877192983,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7777777777777778
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7333333333333334,
+      "n": 57,
+      "precision_at_1": 0.6140350877192983,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7777777777777778
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7508771929824563,
+      "n": 57,
+      "precision_at_1": 0.6491228070175439,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7953216374269007
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7508771929824563,
+      "n": 57,
+      "precision_at_1": 0.6491228070175439,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7953216374269007
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.5,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7461988304093568,
+      "n": 57,
+      "precision_at_1": 0.6491228070175439,
+      "recall_at_3": 0.8187134502923976,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7953216374269007
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.5,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7461988304093568,
+      "n": 57,
+      "precision_at_1": 0.6491228070175439,
+      "recall_at_3": 0.8187134502923976,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7953216374269007
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.75,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7597660818713451,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8128654970760234,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8046783625730994
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.75,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7597660818713451,
+      "n": 57,
+      "precision_at_1": 0.6842105263157895,
+      "recall_at_3": 0.8128654970760234,
+      "hit_at_3": 0.9298245614035088,
+      "mrr": 0.8046783625730994
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.9,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7121052631578948,
+      "n": 57,
+      "precision_at_1": 0.5964912280701754,
+      "recall_at_3": 0.8040935672514621,
+      "hit_at_3": 0.9122807017543859,
+      "mrr": 0.7593567251461988
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 0.9,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7121052631578948,
+      "n": 57,
+      "precision_at_1": 0.5964912280701754,
+      "recall_at_3": 0.8040935672514621,
+      "hit_at_3": 0.9122807017543859,
+      "mrr": 0.7593567251461988
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 1.0,
+        "distinct_documents": false,
+        "candidate_k": 8
+      },
+      "objective": 0.7121052631578948,
+      "n": 57,
+      "precision_at_1": 0.5964912280701754,
+      "recall_at_3": 0.8040935672514621,
+      "hit_at_3": 0.9122807017543859,
+      "mrr": 0.7593567251461988
+    },
+    {
+      "config": {
+        "lexical_weight": 0.5,
+        "prior_weight": 1.0,
+        "distinct_documents": true,
+        "candidate_k": 8
+      },
+      "objective": 0.7121052631578948,
+      "n": 57,
+      "precision_at_1": 0.5964912280701754,
+      "recall_at_3": 0.8040935672514621,
+      "hit_at_3": 0.9122807017543859,
+      "mrr": 0.7593567251461988
+    }
+  ],
+  "selected": {
+    "config": {
+      "lexical_weight": 0.0,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    "objective": 0.8429239766081872,
+    "n": 57,
+    "precision_at_1": 0.8245614035087719,
+    "recall_at_3": 0.8362573099415205,
+    "hit_at_3": 0.9473684210526315,
+    "mrr": 0.8929824561403509
+  },
+  "baselines": {
+    "bm25": {
+      "n": 57,
+      "precision_at_1": 0.3157894736842105,
+      "recall_at_3": 0.5614035087719298,
+      "hit_at_3": 0.6666666666666666,
+      "mrr": 0.5108187134502924,
+      "cases": [
+        {
+          "id": "d001",
+          "query": "选课预选阶段是什么时候",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_04",
+            "faq_1021b2da_01",
+            "course_selection_8f228615_01",
+            "faq_1021b2da_03",
+            "faq_1021b2da_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d002",
+          "query": "退课截止到第几周",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "course_drop",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_03",
+            "course_drop_f222d9fb_01",
+            "academic_calendar_fe07672d_01",
+            "course_drop_f222d9fb_02",
+            "thesis_defense_797100ac_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d003",
+          "query": "重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "exam_makeup",
+            "course_retake",
+            "tuition_payment",
+            "faq"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_03",
+            "exam_makeup_9839bad3_03",
+            "course_retake_0948b628_01",
+            "tuition_payment_8fc7ab7f_06",
+            "faq_1021b2da_06"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "id": "d004",
+          "query": "国家奖学金什么时候评",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_04",
+            "scholarship_aae4db18_01",
+            "international_exchange_22e690b9_05",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d005",
+          "query": "助学金和奖学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "transfer_major",
+            "freshman_guide",
+            "dorm_repair",
+            "faq"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_05",
+            "freshman_guide_fd5b9cca_06",
+            "dorm_repair_e2b98dba_06",
+            "faq_1021b2da_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d006",
+          "query": "学费怎么交",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "lab_safety",
+            "campus_life",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "lab_safety_b1e66c37_05",
+            "faq_1021b2da_06",
+            "campus_life_b03f8aa8_03",
+            "tuition_payment_8fc7ab7f_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "id": "d007",
+          "query": "助学贷款怎么申请",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "faq",
+            "tuition_payment",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_06",
+            "faq_1021b2da_04",
+            "tuition_payment_8fc7ab7f_05",
+            "financial_aid_2a543031_06",
+            "financial_aid_2a543031_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "id": "d008",
+          "query": "宿舍空调坏了怎么报修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_repair",
+            "campus_card",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "dorm_repair_e2b98dba_01",
+            "dorm_repair_e2b98dba_06",
+            "campus_card_eeda4d98_05",
+            "dorm_application_dcfd4ed2_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d009",
+          "query": "校园卡丢了怎么挂失",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_05",
+            "faq_1021b2da_06",
+            "campus_card_eeda4d98_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d010",
+          "query": "校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "course_selection",
+            "faq",
+            "campus_network"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "course_selection_8f228615_02",
+            "faq_1021b2da_05",
+            "campus_network_92654d2e_05",
+            "campus_network_92654d2e_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "id": "d011",
+          "query": "图书馆几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "freshman_guide",
+            "campus_card",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_06",
+            "library_rules_546db370_00",
+            "freshman_guide_fd5b9cca_04",
+            "campus_card_eeda4d98_01",
+            "financial_aid_2a543031_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d012",
+          "query": "末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_00",
+            "academic_calendar_fe07672d_01",
+            "academic_calendar_fe07672d_02",
+            "academic_calendar_fe07672d_03",
+            "academic_calendar_fe07672d_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d013",
+          "query": "在读证明怎么开",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "faq_1021b2da_03",
+            "faq_1021b2da_02",
+            "leave_attendance_0f4b13a0_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d014",
+          "query": "转专业要考什么",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "faq",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "faq_1021b2da_03",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d015",
+          "query": "GPA 怎么算",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "credit_gpa",
+            "club_activities",
+            "scholarship",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "credit_gpa_43db151a_02",
+            "club_activities_42294969_05",
+            "scholarship_aae4db18_01",
+            "international_exchange_22e690b9_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d016",
+          "query": "什么时候能抢课啊",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "faq"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_03",
+            "faq_1021b2da_04",
+            "faq_1021b2da_05",
+            "faq_1021b2da_01",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d017",
+          "query": "上完课觉得太水想退掉",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "freshman_guide",
+            "minor_dual_degree",
+            "course_drop",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_03",
+            "freshman_guide_fd5b9cca_03",
+            "minor_dual_degree_3c4d7e5f_02",
+            "course_drop_f222d9fb_04",
+            "graduation_requirements_ab41c3f7_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "id": "d018",
+          "query": "之前挂了能不能再上一次",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq",
+            "transfer_major",
+            "scholarship",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "faq_1021b2da_05",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "freshman_guide_fd5b9cca_06"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d019",
+          "query": "学校给不给钱啊",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "academic_status",
+            "graduation_requirements",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_01",
+            "academic_status_ef5c7705_04",
+            "graduation_requirements_ab41c3f7_02",
+            "exam_makeup_9839bad3_03",
+            "academic_status_ef5c7705_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d020",
+          "query": "没钱交学费怎么办",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "freshman_guide",
+            "exam_makeup",
+            "transfer_major",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "freshman_guide_fd5b9cca_07",
+            "exam_makeup_9839bad3_04",
+            "transfer_major_fe892a11_05",
+            "dorm_repair_e2b98dba_06"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d021",
+          "query": "宿舍热死了找哪儿",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card",
+            "dorm_application",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_05",
+            "dorm_application_dcfd4ed2_02",
+            "freshman_guide_fd5b9cca_07",
+            "campus_card_eeda4d98_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d022",
+          "query": "校园卡找不到了怎么办",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_02",
+            "campus_card_eeda4d98_03",
+            "exam_makeup_9839bad3_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d023",
+          "query": "网连不上找谁",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "international_exchange",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "faq_1021b2da_05",
+            "international_exchange_22e690b9_03",
+            "academic_calendar_fe07672d_00",
+            "academic_calendar_fe07672d_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d024",
+          "query": "想去图书馆看书什么时候开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_03",
+            "faq_1021b2da_04",
+            "library_rules_546db370_06",
+            "faq_1021b2da_01",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d025",
+          "query": "校门口那大巴车几点最后一趟",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_00",
+            "academic_calendar_fe07672d_01",
+            "academic_calendar_fe07672d_02",
+            "academic_calendar_fe07672d_03",
+            "academic_calendar_fe07672d_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d026",
+          "query": "要开证明去哪儿弄",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "leave_attendance",
+            "club_activities",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "leave_attendance_0f4b13a0_01",
+            "club_activities_42294969_04",
+            "freshman_guide_fd5b9cca_05",
+            "freshman_guide_fd5b9cca_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d027",
+          "query": "想换专业得考啥",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "minor_dual_degree",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_01",
+            "scholarship_aae4db18_04",
+            "minor_dual_degree_3c4d7e5f_02",
+            "credit_gpa_43db151a_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d028",
+          "query": "绩点到底是咋算的啊",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements",
+            "transfer_major",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "graduation_requirements_ab41c3f7_02",
+            "transfer_major_fe892a11_01",
+            "course_retake_0948b628_03",
+            "course_retake_0948b628_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d029",
+          "query": "课选多了能不能退",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq",
+            "transfer_major",
+            "scholarship",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "faq_1021b2da_05",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "course_drop_f222d9fb_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.2
+        },
+        {
+          "id": "d030",
+          "query": "挂科会不会影响毕业啊",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "course_drop",
+            "teaching_evaluation",
+            "graduation_requirements",
+            "discipline"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_05",
+            "course_drop_f222d9fb_05",
+            "teaching_evaluation_6a9b94ec_05",
+            "graduation_requirements_ab41c3f7_04",
+            "discipline_674b853c_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "id": "d031",
+          "query": "GPA 怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "scholarship",
+            "teaching_evaluation",
+            "transfer_major",
+            "faq"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04",
+            "teaching_evaluation_6a9b94ec_05",
+            "transfer_major_fe892a11_05",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d032",
+          "query": "挂科还有学分吗 能毕业吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "exam_makeup",
+            "minor_dual_degree",
+            "scholarship",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "exam_makeup_9839bad3_04",
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d033",
+          "query": "转专业怎么申请 有几次机会",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "transfer_major",
+            "faq"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_05",
+            "faq_1021b2da_03",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d034",
+          "query": "奖学金什么时候评 助学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "faq",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "faq_1021b2da_04",
+            "transfer_major_fe892a11_05",
+            "faq_1021b2da_03",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d035",
+          "query": "宿舍空调坏了 找谁修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_repair",
+            "campus_card",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "faq_1021b2da_06",
+            "dorm_repair_e2b98dba_01",
+            "campus_card_eeda4d98_05",
+            "dorm_application_dcfd4ed2_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d036",
+          "query": "退课截止到第几周 会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "course_drop",
+            "tuition_payment",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_03",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_02",
+            "tuition_payment_8fc7ab7f_05",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d037",
+          "query": "补考怎么申请 缓考需要什么证明",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_02",
+            "faq_1021b2da_03",
+            "exam_makeup_9839bad3_04",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d038",
+          "query": "图书馆能占座吗 几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "dorm_repair",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "scholarship_aae4db18_03",
+            "dorm_repair_e2b98dba_06",
+            "library_rules_546db370_06"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.25
+        },
+        {
+          "id": "d039",
+          "query": "校车从哪坐 末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "minor_dual_degree",
+            "dorm_repair",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "dorm_repair_e2b98dba_04",
+            "course_drop_f222d9fb_02",
+            "shuttle_bus_c03998f5_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d040",
+          "query": "在读证明怎么开 成绩单去哪拿",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "credit_gpa_43db151a_03",
+            "faq_1021b2da_03",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d041",
+          "query": "退课会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "teaching_evaluation",
+            "minor_dual_degree",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_01",
+            "teaching_evaluation_6a9b94ec_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "credit_gpa_43db151a_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d042",
+          "query": "补考怎么申请",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_02",
+            "exam_makeup_9839bad3_04",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_01",
+            "exam_makeup_9839bad3_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d043",
+          "query": "退课影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "minor_dual_degree",
+            "transfer_major",
+            "teaching_evaluation",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "transfer_major_fe892a11_05",
+            "teaching_evaluation_6a9b94ec_05",
+            "credit_gpa_43db151a_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d044",
+          "query": "转专业之后绩点怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "freshman_guide",
+            "faq"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_01",
+            "freshman_guide_fd5b9cca_07",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.3333333333333333,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d045",
+          "query": "GPA 不够能毕业吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "exam_makeup",
+            "minor_dual_degree",
+            "scholarship",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "exam_makeup_9839bad3_04",
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d046",
+          "query": "助学金和奖学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "faq",
+            "transfer_major",
+            "tuition_payment",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "faq_1021b2da_04",
+            "transfer_major_fe892a11_05",
+            "tuition_payment_8fc7ab7f_05",
+            "freshman_guide_fd5b9cca_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.3333333333333333,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d047",
+          "query": "宿舍空调坏了怎么报修 换宿舍要什么理由",
+          "relevant_doc_ids": [
+            "dorm_application",
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_repair",
+            "dorm_application",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "dorm_repair_e2b98dba_01",
+            "dorm_application_dcfd4ed2_02",
+            "faq_1021b2da_02",
+            "freshman_guide_fd5b9cca_07"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d048",
+          "query": "补考怎么申请 考试能带计算器吗",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "faq",
+            "exam_rules",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_04",
+            "faq_1021b2da_02",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_01",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d049",
+          "query": "绩点怎么算 重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "course_retake",
+            "minor_dual_degree",
+            "credit_gpa",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "course_retake_0948b628_01",
+            "minor_dual_degree_3c4d7e5f_03",
+            "credit_gpa_43db151a_02",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d050",
+          "query": "校园卡丢了怎么挂失 校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_card",
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card",
+            "course_selection",
+            "campus_network"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_04",
+            "course_selection_8f228615_02",
+            "campus_network_92654d2e_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d051",
+          "query": "图书馆几点开门 校车末班车几点",
+          "relevant_doc_ids": [
+            "library_rules",
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "shuttle_bus",
+            "minor_dual_degree",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_06",
+            "shuttle_bus_c03998f5_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "library_rules_546db370_00",
+            "freshman_guide_fd5b9cca_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d052",
+          "query": "GPA 怎么算 学分不够能毕业吗 挂科影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "minor_dual_degree",
+            "scholarship",
+            "teaching_evaluation",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04",
+            "teaching_evaluation_6a9b94ec_05",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d053",
+          "query": "退课记不记 W 影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "minor_dual_degree",
+            "transfer_major",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "course_drop_f222d9fb_01",
+            "transfer_major_fe892a11_05",
+            "credit_gpa_43db151a_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d054",
+          "query": "GPA 不够能毕业吗 影响保研吗 挂科怎么算",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "minor_dual_degree",
+            "scholarship",
+            "teaching_evaluation",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04",
+            "teaching_evaluation_6a9b94ec_05",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d055",
+          "query": "国家奖学金什么时候评 助学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "faq",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "faq_1021b2da_04",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_01",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.3333333333333333,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d056",
+          "query": "GPA咋算啊?",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "faq",
+            "teaching_evaluation",
+            "scholarship",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "faq_1021b2da_02",
+            "teaching_evaluation_6a9b94ec_05",
+            "scholarship_aae4db18_04",
+            "club_activities_42294969_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d057",
+          "query": "退课会W吗 gpa怎么算 挂科学分?",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "course_drop",
+            "teaching_evaluation",
+            "scholarship",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "course_drop_f222d9fb_02",
+            "teaching_evaluation_6a9b94ec_05",
+            "scholarship_aae4db18_04",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        }
+      ]
+    },
+    "dense": {
+      "n": 57,
+      "precision_at_1": 0.8245614035087719,
+      "recall_at_3": 0.8362573099415205,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.8859649122807017,
+      "cases": [
+        {
+          "id": "d001",
+          "query": "选课预选阶段是什么时候",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "academic_calendar",
+            "teaching_evaluation",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_01",
+            "academic_calendar_fe07672d_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "academic_calendar_fe07672d_03",
+            "faq_1021b2da_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d002",
+          "query": "退课截止到第几周",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "course_drop",
+            "teaching_evaluation",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_03",
+            "academic_calendar_fe07672d_04",
+            "course_drop_f222d9fb_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d003",
+          "query": "重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "dorm_repair",
+            "library_rules",
+            "leave_attendance",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_01",
+            "dorm_repair_e2b98dba_04",
+            "library_rules_546db370_03",
+            "leave_attendance_0f4b13a0_03",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d004",
+          "query": "国家奖学金什么时候评",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_02",
+            "scholarship_aae4db18_03",
+            "scholarship_aae4db18_01",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d005",
+          "query": "助学金和奖学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "financial_aid",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "financial_aid_2a543031_05",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_02",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d006",
+          "query": "学费怎么交",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "faq",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_02",
+            "faq_1021b2da_04",
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_05",
+            "minor_dual_degree_3c4d7e5f_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d007",
+          "query": "助学贷款怎么申请",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "financial_aid",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_06",
+            "financial_aid_2a543031_03",
+            "financial_aid_2a543031_02",
+            "financial_aid_2a543031_06",
+            "scholarship_aae4db18_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d008",
+          "query": "宿舍空调坏了怎么报修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_03",
+            "dorm_repair_e2b98dba_04",
+            "dorm_repair_e2b98dba_01",
+            "dorm_application_dcfd4ed2_02",
+            "dorm_application_dcfd4ed2_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d009",
+          "query": "校园卡丢了怎么挂失",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_05",
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_03",
+            "campus_card_eeda4d98_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d010",
+          "query": "校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "campus_network",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_02",
+            "campus_network_92654d2e_01",
+            "campus_network_92654d2e_03",
+            "faq_1021b2da_05",
+            "campus_network_92654d2e_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d011",
+          "query": "图书馆几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "campus_card",
+            "campus_life"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_01",
+            "library_rules_546db370_04",
+            "library_rules_546db370_06",
+            "campus_card_eeda4d98_01",
+            "campus_life_b03f8aa8_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d012",
+          "query": "末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_03",
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_01",
+            "contact_directory_873a35dc_05",
+            "shuttle_bus_c03998f5_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d013",
+          "query": "在读证明怎么开",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "academic_status",
+            "course_retake",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "academic_status_ef5c7705_05",
+            "course_retake_0948b628_05",
+            "credit_gpa_43db151a_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d014",
+          "query": "转专业要考什么",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_04",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d015",
+          "query": "GPA 怎么算",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "course_drop",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_01",
+            "credit_gpa_43db151a_01",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d016",
+          "query": "什么时候能抢课啊",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "academic_calendar",
+            "transfer_major",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_01",
+            "academic_calendar_fe07672d_01",
+            "transfer_major_fe892a11_02",
+            "grade_review_4d8c12b8_02",
+            "academic_calendar_fe07672d_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d017",
+          "query": "上完课觉得太水想退掉",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "academic_status",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_04",
+            "academic_status_ef5c7705_03",
+            "course_selection_8f228615_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d018",
+          "query": "之前挂了能不能再上一次",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "grade_review",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_03",
+            "grade_review_4d8c12b8_02",
+            "thesis_defense_797100ac_04",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d019",
+          "query": "学校给不给钱啊",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_03",
+            "tuition_payment_8fc7ab7f_03",
+            "financial_aid_2a543031_05",
+            "financial_aid_2a543031_02",
+            "tuition_payment_8fc7ab7f_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d020",
+          "query": "没钱交学费怎么办",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "faq",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_05",
+            "faq_1021b2da_04",
+            "freshman_guide_fd5b9cca_06",
+            "tuition_payment_8fc7ab7f_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d021",
+          "query": "宿舍热死了找哪儿",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "campus_life",
+            "financial_aid",
+            "internship"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_02",
+            "campus_life_b03f8aa8_05",
+            "financial_aid_2a543031_06",
+            "dorm_application_dcfd4ed2_04",
+            "internship_4812c8b7_06"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d022",
+          "query": "校园卡找不到了怎么办",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_00",
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d023",
+          "query": "网连不上找谁",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_04",
+            "campus_network_92654d2e_03",
+            "campus_network_92654d2e_01",
+            "campus_network_92654d2e_05",
+            "course_selection_8f228615_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d024",
+          "query": "想去图书馆看书什么时候开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_04",
+            "library_rules_546db370_01",
+            "library_rules_546db370_02",
+            "library_rules_546db370_06",
+            "campus_card_eeda4d98_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d025",
+          "query": "校门口那大巴车几点最后一趟",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_03",
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_05",
+            "library_rules_546db370_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d026",
+          "query": "要开证明去哪儿弄",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "faq",
+            "graduation_requirements",
+            "financial_aid",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "faq_1021b2da_06",
+            "graduation_requirements_ab41c3f7_05",
+            "financial_aid_2a543031_06",
+            "course_retake_0948b628_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d027",
+          "query": "想换专业得考啥",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "minor_dual_degree",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_05",
+            "minor_dual_degree_3c4d7e5f_02",
+            "academic_calendar_fe07672d_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d028",
+          "query": "绩点到底是咋算的啊",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "leave_attendance",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "credit_gpa_43db151a_01",
+            "course_retake_0948b628_01",
+            "leave_attendance_0f4b13a0_02",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d029",
+          "query": "课选多了能不能退",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_01",
+            "course_selection_8f228615_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d030",
+          "query": "挂科会不会影响毕业啊",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "thesis_defense",
+            "graduation_requirements",
+            "minor_dual_degree",
+            "discipline"
+          ],
+          "chunk_ids": [
+            "thesis_defense_797100ac_04",
+            "graduation_requirements_ab41c3f7_03",
+            "minor_dual_degree_3c4d7e5f_05",
+            "discipline_674b853c_05",
+            "graduation_requirements_ab41c3f7_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d031",
+          "query": "GPA 怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_drop",
+            "scholarship",
+            "course_retake",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_01",
+            "scholarship_aae4db18_03",
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d032",
+          "query": "挂科还有学分吗 能毕业吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "thesis_defense",
+            "course_retake",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_03",
+            "graduation_requirements_ab41c3f7_02",
+            "thesis_defense_797100ac_04",
+            "course_retake_0948b628_01",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d033",
+          "query": "转专业怎么申请 有几次机会",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_04",
+            "thesis_defense_797100ac_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d034",
+          "query": "奖学金什么时候评 助学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "international_exchange",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_02",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_04",
+            "scholarship_aae4db18_01",
+            "financial_aid_2a543031_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d035",
+          "query": "宿舍空调坏了 找谁修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_04",
+            "dorm_repair_e2b98dba_03",
+            "dorm_repair_e2b98dba_01",
+            "dorm_application_dcfd4ed2_02",
+            "dorm_repair_e2b98dba_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d036",
+          "query": "退课截止到第几周 会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "academic_calendar",
+            "leave_attendance",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "academic_calendar_fe07672d_03",
+            "leave_attendance_0f4b13a0_05",
+            "course_drop_f222d9fb_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d037",
+          "query": "补考怎么申请 缓考需要什么证明",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "exam_rules",
+            "faq",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_02",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_04",
+            "faq_1021b2da_02",
+            "graduation_requirements_ab41c3f7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d038",
+          "query": "图书馆能占座吗 几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_04",
+            "library_rules_546db370_05",
+            "library_rules_546db370_01",
+            "library_rules_546db370_06",
+            "campus_card_eeda4d98_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d039",
+          "query": "校车从哪坐 末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_03",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_05",
+            "academic_calendar_fe07672d_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d040",
+          "query": "在读证明怎么开 成绩单去哪拿",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "faq",
+            "credit_gpa",
+            "grade_review",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "faq_1021b2da_06",
+            "credit_gpa_43db151a_03",
+            "grade_review_4d8c12b8_03",
+            "contact_directory_873a35dc_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d041",
+          "query": "退课会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_05",
+            "leave_attendance_0f4b13a0_05",
+            "course_drop_f222d9fb_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d042",
+          "query": "补考怎么申请",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "exam_rules",
+            "faq"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_02",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_04",
+            "exam_makeup_9839bad3_01",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d043",
+          "query": "退课影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "course_retake",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_02",
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d044",
+          "query": "转专业之后绩点怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "credit_gpa",
+            "course_retake",
+            "course_drop",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_01",
+            "graduation_requirements_ab41c3f7_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d045",
+          "query": "GPA 不够能毕业吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "graduation_requirements",
+            "credit_gpa",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_03",
+            "credit_gpa_43db151a_02",
+            "graduation_requirements_ab41c3f7_02",
+            "minor_dual_degree_3c4d7e5f_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d046",
+          "query": "助学金和奖学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "faq",
+            "scholarship",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_04",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d047",
+          "query": "宿舍空调坏了怎么报修 换宿舍要什么理由",
+          "relevant_doc_ids": [
+            "dorm_application",
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_02",
+            "dorm_repair_e2b98dba_04",
+            "dorm_repair_e2b98dba_03",
+            "dorm_application_dcfd4ed2_03",
+            "dorm_repair_e2b98dba_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d048",
+          "query": "补考怎么申请 考试能带计算器吗",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_01",
+            "exam_makeup_9839bad3_04",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d049",
+          "query": "绩点怎么算 重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "credit_gpa",
+            "minor_dual_degree",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_01",
+            "credit_gpa_43db151a_02",
+            "minor_dual_degree_3c4d7e5f_03",
+            "exam_makeup_9839bad3_01",
+            "exam_makeup_9839bad3_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d050",
+          "query": "校园卡丢了怎么挂失 校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_card",
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_05",
+            "course_selection_8f228615_02",
+            "campus_card_eeda4d98_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d051",
+          "query": "图书馆几点开门 校车末班车几点",
+          "relevant_doc_ids": [
+            "library_rules",
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_03",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_02",
+            "library_rules_546db370_01",
+            "academic_calendar_fe07672d_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d052",
+          "query": "GPA 怎么算 学分不够能毕业吗 挂科影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "course_drop",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_01",
+            "graduation_requirements_ab41c3f7_02",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.3333333333333333,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d053",
+          "query": "退课记不记 W 影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "course_retake",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_02",
+            "course_retake_0948b628_01",
+            "credit_gpa_43db151a_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d054",
+          "query": "GPA 不够能毕业吗 影响保研吗 挂科怎么算",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "graduation_requirements",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_02",
+            "course_drop_f222d9fb_01",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d055",
+          "query": "国家奖学金什么时候评 助学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_02",
+            "scholarship_aae4db18_04",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.3333333333333333,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d056",
+          "query": "GPA咋算啊?",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "course_drop",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "credit_gpa_43db151a_01",
+            "course_drop_f222d9fb_01",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d057",
+          "query": "退课会W吗 gpa怎么算 挂科学分?",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "credit_gpa",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_05",
+            "course_retake_0948b628_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    },
+    "legacy": {
+      "n": 57,
+      "precision_at_1": 0.6140350877192983,
+      "recall_at_3": 0.8304093567251463,
+      "hit_at_3": 0.9473684210526315,
+      "mrr": 0.7777777777777778,
+      "cases": [
+        {
+          "id": "d001",
+          "query": "选课预选阶段是什么时候",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "faq",
+            "teaching_evaluation",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_01",
+            "faq_1021b2da_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "academic_calendar_fe07672d_01",
+            "academic_calendar_fe07672d_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d002",
+          "query": "退课截止到第几周",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "course_drop",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_03",
+            "course_drop_f222d9fb_01",
+            "academic_calendar_fe07672d_04",
+            "academic_calendar_fe07672d_01",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d003",
+          "query": "重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "minor_dual_degree",
+            "leave_attendance",
+            "dorm_repair",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_01",
+            "minor_dual_degree_3c4d7e5f_03",
+            "leave_attendance_0f4b13a0_03",
+            "dorm_repair_e2b98dba_04",
+            "exam_makeup_9839bad3_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d004",
+          "query": "国家奖学金什么时候评",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_02",
+            "scholarship_aae4db18_04",
+            "scholarship_aae4db18_01",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d005",
+          "query": "助学金和奖学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "faq",
+            "international_exchange",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "faq_1021b2da_04",
+            "international_exchange_22e690b9_05",
+            "financial_aid_2a543031_05",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d006",
+          "query": "学费怎么交",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "tuition_payment",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "tuition_payment_8fc7ab7f_02",
+            "minor_dual_degree_3c4d7e5f_03",
+            "tuition_payment_8fc7ab7f_05",
+            "tuition_payment_8fc7ab7f_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d007",
+          "query": "助学贷款怎么申请",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "freshman_guide",
+            "scholarship",
+            "faq"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_02",
+            "freshman_guide_fd5b9cca_06",
+            "financial_aid_2a543031_03",
+            "scholarship_aae4db18_02",
+            "faq_1021b2da_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d008",
+          "query": "宿舍空调坏了怎么报修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_repair",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "dorm_repair_e2b98dba_01",
+            "dorm_application_dcfd4ed2_03",
+            "dorm_application_dcfd4ed2_02",
+            "dorm_repair_e2b98dba_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d009",
+          "query": "校园卡丢了怎么挂失",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_02",
+            "campus_card_eeda4d98_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d010",
+          "query": "校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "campus_network",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_02",
+            "campus_network_92654d2e_03",
+            "campus_network_92654d2e_01",
+            "campus_network_92654d2e_05",
+            "faq_1021b2da_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d011",
+          "query": "图书馆几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_01",
+            "library_rules_546db370_04",
+            "library_rules_546db370_06",
+            "financial_aid_2a543031_04",
+            "library_rules_546db370_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d012",
+          "query": "末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_03",
+            "shuttle_bus_c03998f5_01",
+            "academic_calendar_fe07672d_05",
+            "academic_calendar_fe07672d_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d013",
+          "query": "在读证明怎么开",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "credit_gpa",
+            "academic_status"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "credit_gpa_43db151a_03",
+            "academic_status_ef5c7705_05",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d014",
+          "query": "转专业要考什么",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "faq",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_01",
+            "faq_1021b2da_03",
+            "transfer_major_fe892a11_03",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d015",
+          "query": "GPA 怎么算",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "international_exchange",
+            "scholarship",
+            "minor_dual_degree",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "international_exchange_22e690b9_02",
+            "scholarship_aae4db18_01",
+            "minor_dual_degree_3c4d7e5f_02",
+            "club_activities_42294969_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d016",
+          "query": "什么时候能抢课啊",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "faq",
+            "teaching_evaluation",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_02",
+            "faq_1021b2da_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "faq_1021b2da_03",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d017",
+          "query": "上完课觉得太水想退掉",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "course_drop",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_03",
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_02",
+            "teaching_evaluation_6a9b94ec_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d018",
+          "query": "之前挂了能不能再上一次",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "thesis_defense",
+            "exam_makeup",
+            "grade_review",
+            "transfer_major",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "thesis_defense_797100ac_04",
+            "exam_makeup_9839bad3_03",
+            "grade_review_4d8c12b8_02",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d019",
+          "query": "学校给不给钱啊",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "tuition_payment",
+            "academic_status"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_05",
+            "tuition_payment_8fc7ab7f_03",
+            "financial_aid_2a543031_02",
+            "financial_aid_2a543031_03",
+            "academic_status_ef5c7705_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d020",
+          "query": "没钱交学费怎么办",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "tuition_payment",
+            "faq"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_07",
+            "tuition_payment_8fc7ab7f_03",
+            "faq_1021b2da_04",
+            "freshman_guide_fd5b9cca_06",
+            "tuition_payment_8fc7ab7f_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d021",
+          "query": "宿舍热死了找哪儿",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_application",
+            "campus_life",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "dorm_application_dcfd4ed2_02",
+            "dorm_application_dcfd4ed2_04",
+            "campus_life_b03f8aa8_05",
+            "campus_card_eeda4d98_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "d022",
+          "query": "校园卡找不到了怎么办",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_02",
+            "campus_card_eeda4d98_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d023",
+          "query": "网连不上找谁",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "faq"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_03",
+            "campus_network_92654d2e_05",
+            "campus_network_92654d2e_04",
+            "faq_1021b2da_05",
+            "faq_1021b2da_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d024",
+          "query": "想去图书馆看书什么时候开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "faq"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_01",
+            "library_rules_546db370_04",
+            "library_rules_546db370_02",
+            "faq_1021b2da_01",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d025",
+          "query": "校门口那大巴车几点最后一趟",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_02",
+            "academic_calendar_fe07672d_05",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_03",
+            "academic_calendar_fe07672d_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d026",
+          "query": "要开证明去哪儿弄",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "club_activities",
+            "graduation_requirements",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "club_activities_42294969_04",
+            "graduation_requirements_ab41c3f7_05",
+            "leave_attendance_0f4b13a0_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d027",
+          "query": "想换专业得考啥",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_01",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_03",
+            "minor_dual_degree_3c4d7e5f_01",
+            "minor_dual_degree_3c4d7e5f_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d028",
+          "query": "绩点到底是咋算的啊",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "scholarship",
+            "transfer_major",
+            "course_retake",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "scholarship_aae4db18_03",
+            "transfer_major_fe892a11_01",
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d029",
+          "query": "课选多了能不能退",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_02",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d030",
+          "query": "挂科会不会影响毕业啊",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "discipline",
+            "graduation_requirements",
+            "course_drop",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_05",
+            "discipline_674b853c_05",
+            "graduation_requirements_ab41c3f7_03",
+            "course_drop_f222d9fb_05",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "id": "d031",
+          "query": "GPA 怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "scholarship",
+            "course_retake",
+            "teaching_evaluation",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "scholarship_aae4db18_03",
+            "course_retake_0948b628_01",
+            "teaching_evaluation_6a9b94ec_05",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d032",
+          "query": "挂科还有学分吗 能毕业吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "minor_dual_degree",
+            "course_retake",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_03",
+            "graduation_requirements_ab41c3f7_02",
+            "minor_dual_degree_3c4d7e5f_05",
+            "course_retake_0948b628_01",
+            "exam_makeup_9839bad3_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d033",
+          "query": "转专业怎么申请 有几次机会",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "transfer_major",
+            "academic_calendar",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_03",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_01",
+            "academic_calendar_fe07672d_03",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d034",
+          "query": "奖学金什么时候评 助学金能同时拿吗",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "transfer_major",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_02",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_05",
+            "international_exchange_22e690b9_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d035",
+          "query": "宿舍空调坏了 找谁修",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "dorm_repair",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_05",
+            "dorm_repair_e2b98dba_01",
+            "dorm_application_dcfd4ed2_02",
+            "dorm_repair_e2b98dba_03",
+            "dorm_application_dcfd4ed2_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d036",
+          "query": "退课截止到第几周 会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "academic_calendar",
+            "leave_attendance",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_02",
+            "academic_calendar_fe07672d_03",
+            "leave_attendance_0f4b13a0_05",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d037",
+          "query": "补考怎么申请 缓考需要什么证明",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "faq",
+            "graduation_requirements",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_02",
+            "faq_1021b2da_02",
+            "graduation_requirements_ab41c3f7_05",
+            "exam_makeup_9839bad3_04",
+            "exam_rules_14167b7e_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d038",
+          "query": "图书馆能占座吗 几点开门",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_05",
+            "library_rules_546db370_01",
+            "library_rules_546db370_04",
+            "library_rules_546db370_06",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d039",
+          "query": "校车从哪坐 末班车几点",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_03",
+            "academic_calendar_fe07672d_05",
+            "shuttle_bus_c03998f5_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d040",
+          "query": "在读证明怎么开 成绩单去哪拿",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "certificate_archive",
+            "credit_gpa",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_06",
+            "certificate_archive_41e4b808_01",
+            "credit_gpa_43db151a_03",
+            "contact_directory_873a35dc_06",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d041",
+          "query": "退课会不会记 W",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "credit_gpa",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_01",
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_02",
+            "leave_attendance_0f4b13a0_05",
+            "course_drop_f222d9fb_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d042",
+          "query": "补考怎么申请",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "faq",
+            "graduation_requirements",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_02",
+            "faq_1021b2da_02",
+            "exam_makeup_9839bad3_04",
+            "graduation_requirements_ab41c3f7_05",
+            "exam_rules_14167b7e_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d043",
+          "query": "退课影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_drop",
+            "course_retake",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_01",
+            "course_retake_0948b628_01",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d044",
+          "query": "转专业之后绩点怎么算 影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "credit_gpa",
+            "course_retake",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_01",
+            "credit_gpa_43db151a_02",
+            "transfer_major_fe892a11_05",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d045",
+          "query": "GPA 不够能毕业吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "course_retake",
+            "minor_dual_degree",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_03",
+            "graduation_requirements_ab41c3f7_02",
+            "course_retake_0948b628_01",
+            "minor_dual_degree_3c4d7e5f_05",
+            "credit_gpa_43db151a_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d046",
+          "query": "助学金和奖学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "tuition_payment",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_04",
+            "tuition_payment_8fc7ab7f_05",
+            "international_exchange_22e690b9_05",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d047",
+          "query": "宿舍空调坏了怎么报修 换宿舍要什么理由",
+          "relevant_doc_ids": [
+            "dorm_application",
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "dorm_repair",
+            "faq"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_02",
+            "dorm_repair_e2b98dba_01",
+            "dorm_repair_e2b98dba_03",
+            "dorm_repair_e2b98dba_04",
+            "faq_1021b2da_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d048",
+          "query": "补考怎么申请 考试能带计算器吗",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "faq",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "faq_1021b2da_02",
+            "exam_makeup_9839bad3_04",
+            "exam_makeup_9839bad3_02",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d049",
+          "query": "绩点怎么算 重修怎么收费",
+          "relevant_doc_ids": [
+            "course_retake",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_retake",
+            "exam_makeup",
+            "minor_dual_degree",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "exam_makeup_9839bad3_01",
+            "minor_dual_degree_3c4d7e5f_03",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d050",
+          "query": "校园卡丢了怎么挂失 校园网密码忘了怎么办",
+          "relevant_doc_ids": [
+            "campus_card",
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "faq",
+            "course_selection",
+            "campus_network"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "faq_1021b2da_05",
+            "course_selection_8f228615_02",
+            "campus_card_eeda4d98_05",
+            "campus_network_92654d2e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d051",
+          "query": "图书馆几点开门 校车末班车几点",
+          "relevant_doc_ids": [
+            "library_rules",
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_03",
+            "library_rules_546db370_06",
+            "library_rules_546db370_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d052",
+          "query": "GPA 怎么算 学分不够能毕业吗 挂科影响保研吗",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "credit_gpa",
+            "course_retake",
+            "course_drop",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "credit_gpa_43db151a_02",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_01",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d053",
+          "query": "退课记不记 W 影响 GPA 吗 挂科还有学分吗",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_drop",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_05",
+            "course_retake_0948b628_01",
+            "course_drop_f222d9fb_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d054",
+          "query": "GPA 不够能毕业吗 影响保研吗 挂科怎么算",
+          "relevant_doc_ids": [
+            "academic_status",
+            "credit_gpa",
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "graduation_requirements",
+            "credit_gpa",
+            "minor_dual_degree",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_01",
+            "graduation_requirements_ab41c3f7_02",
+            "credit_gpa_43db151a_02",
+            "minor_dual_degree_3c4d7e5f_05",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d055",
+          "query": "国家奖学金什么时候评 助学金能同时拿吗 学费怎么交",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_04",
+            "scholarship_aae4db18_04",
+            "scholarship_aae4db18_02",
+            "tuition_payment_8fc7ab7f_05",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.6666666666666666,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "d056",
+          "query": "GPA咋算啊?",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "club_activities",
+            "course_retake",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "club_activities_42294969_05",
+            "credit_gpa_43db151a_01",
+            "course_retake_0948b628_01",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "d057",
+          "query": "退课会W吗 gpa怎么算 挂科学分?",
+          "relevant_doc_ids": [
+            "course_drop",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "course_drop",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_02",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_05",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    }
+  },
+  "optimized": {
+    "n": 57,
+    "precision_at_1": 0.8245614035087719,
+    "recall_at_3": 0.8362573099415205,
+    "hit_at_3": 0.9473684210526315,
+    "mrr": 0.8929824561403509,
+    "cases": [
+      {
+        "id": "d001",
+        "query": "选课预选阶段是什么时候",
+        "relevant_doc_ids": [
+          "course_selection"
+        ],
+        "retrieved_doc_ids": [
+          "course_selection",
+          "academic_calendar",
+          "teaching_evaluation",
+          "faq",
+          "thesis_defense"
+        ],
+        "chunk_ids": [
+          "course_selection_8f228615_01",
+          "academic_calendar_fe07672d_01",
+          "teaching_evaluation_6a9b94ec_01",
+          "faq_1021b2da_01",
+          "thesis_defense_797100ac_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d002",
+        "query": "退课截止到第几周",
+        "relevant_doc_ids": [
+          "course_drop"
+        ],
+        "retrieved_doc_ids": [
+          "academic_calendar",
+          "course_drop",
+          "teaching_evaluation",
+          "transfer_major",
+          "course_selection"
+        ],
+        "chunk_ids": [
+          "academic_calendar_fe07672d_03",
+          "course_drop_f222d9fb_01",
+          "teaching_evaluation_6a9b94ec_01",
+          "transfer_major_fe892a11_02",
+          "course_selection_8f228615_01"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d003",
+        "query": "重修怎么收费",
+        "relevant_doc_ids": [
+          "course_retake"
+        ],
+        "retrieved_doc_ids": [
+          "course_retake",
+          "dorm_repair",
+          "library_rules",
+          "leave_attendance",
+          "exam_makeup"
+        ],
+        "chunk_ids": [
+          "course_retake_0948b628_01",
+          "dorm_repair_e2b98dba_04",
+          "library_rules_546db370_03",
+          "leave_attendance_0f4b13a0_03",
+          "exam_makeup_9839bad3_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d004",
+        "query": "国家奖学金什么时候评",
+        "relevant_doc_ids": [
+          "scholarship"
+        ],
+        "retrieved_doc_ids": [
+          "scholarship",
+          "international_exchange",
+          "competition_innovation",
+          "teaching_evaluation",
+          "financial_aid"
+        ],
+        "chunk_ids": [
+          "scholarship_aae4db18_02",
+          "international_exchange_22e690b9_05",
+          "competition_innovation_6b5956e0_01",
+          "teaching_evaluation_6a9b94ec_01",
+          "financial_aid_2a543031_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d005",
+        "query": "助学金和奖学金能同时拿吗",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "scholarship"
+        ],
+        "retrieved_doc_ids": [
+          "scholarship",
+          "financial_aid",
+          "international_exchange",
+          "tuition_payment",
+          "freshman_guide"
+        ],
+        "chunk_ids": [
+          "scholarship_aae4db18_04",
+          "financial_aid_2a543031_05",
+          "international_exchange_22e690b9_05",
+          "tuition_payment_8fc7ab7f_05",
+          "freshman_guide_fd5b9cca_06"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d006",
+        "query": "学费怎么交",
+        "relevant_doc_ids": [
+          "tuition_payment"
+        ],
+        "retrieved_doc_ids": [
+          "tuition_payment",
+          "faq",
+          "minor_dual_degree",
+          "financial_aid"
+        ],
+        "chunk_ids": [
+          "tuition_payment_8fc7ab7f_02",
+          "faq_1021b2da_04",
+          "minor_dual_degree_3c4d7e5f_03",
+          "financial_aid_2a543031_03",
+          "tuition_payment_8fc7ab7f_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d007",
+        "query": "助学贷款怎么申请",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "tuition_payment"
+        ],
+        "retrieved_doc_ids": [
+          "freshman_guide",
+          "financial_aid",
+          "scholarship",
+          "international_exchange",
+          "tuition_payment"
+        ],
+        "chunk_ids": [
+          "freshman_guide_fd5b9cca_06",
+          "financial_aid_2a543031_03",
+          "scholarship_aae4db18_02",
+          "international_exchange_22e690b9_05",
+          "tuition_payment_8fc7ab7f_05"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d008",
+        "query": "宿舍空调坏了怎么报修",
+        "relevant_doc_ids": [
+          "dorm_repair"
+        ],
+        "retrieved_doc_ids": [
+          "dorm_repair",
+          "dorm_application"
+        ],
+        "chunk_ids": [
+          "dorm_repair_e2b98dba_03",
+          "dorm_application_dcfd4ed2_02",
+          "dorm_repair_e2b98dba_04",
+          "dorm_repair_e2b98dba_01",
+          "dorm_application_dcfd4ed2_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d009",
+        "query": "校园卡丢了怎么挂失",
+        "relevant_doc_ids": [
+          "campus_card"
+        ],
+        "retrieved_doc_ids": [
+          "campus_card",
+          "faq",
+          "shuttle_bus"
+        ],
+        "chunk_ids": [
+          "campus_card_eeda4d98_04",
+          "faq_1021b2da_05",
+          "shuttle_bus_c03998f5_05",
+          "campus_card_eeda4d98_05",
+          "campus_card_eeda4d98_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d010",
+        "query": "校园网密码忘了怎么办",
+        "relevant_doc_ids": [
+          "campus_network"
+        ],
+        "retrieved_doc_ids": [
+          "course_selection",
+          "campus_network",
+          "faq",
+          "campus_card"
+        ],
+        "chunk_ids": [
+          "course_selection_8f228615_02",
+          "campus_network_92654d2e_01",
+          "faq_1021b2da_05",
+          "campus_card_eeda4d98_05",
+          "campus_network_92654d2e_03"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d011",
+        "query": "图书馆几点开门",
+        "relevant_doc_ids": [
+          "library_rules"
+        ],
+        "retrieved_doc_ids": [
+          "library_rules",
+          "campus_card",
+          "campus_life",
+          "shuttle_bus",
+          "teaching_evaluation"
+        ],
+        "chunk_ids": [
+          "library_rules_546db370_01",
+          "campus_card_eeda4d98_01",
+          "campus_life_b03f8aa8_05",
+          "shuttle_bus_c03998f5_03",
+          "teaching_evaluation_6a9b94ec_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d012",
+        "query": "末班车几点",
+        "relevant_doc_ids": [
+          "shuttle_bus"
+        ],
+        "retrieved_doc_ids": [
+          "shuttle_bus",
+          "contact_directory",
+          "library_rules",
+          "academic_calendar"
+        ],
+        "chunk_ids": [
+          "shuttle_bus_c03998f5_03",
+          "contact_directory_873a35dc_05",
+          "library_rules_546db370_01",
+          "academic_calendar_fe07672d_05",
+          "shuttle_bus_c03998f5_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d013",
+        "query": "在读证明怎么开",
+        "relevant_doc_ids": [
+          "certificate_archive"
+        ],
+        "retrieved_doc_ids": [
+          "faq",
+          "certificate_archive",
+          "academic_status",
+          "course_retake",
+          "credit_gpa"
+        ],
+        "chunk_ids": [
+          "faq_1021b2da_06",
+          "certificate_archive_41e4b808_01",
+          "academic_status_ef5c7705_05",
+          "course_retake_0948b628_05",
+          "credit_gpa_43db151a_03"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d014",
+        "query": "转专业要考什么",
+        "relevant_doc_ids": [
+          "transfer_major"
+        ],
+        "retrieved_doc_ids": [
+          "transfer_major",
+          "scholarship",
+          "graduation_requirements",
+          "credit_gpa",
+          "academic_calendar"
+        ],
+        "chunk_ids": [
+          "transfer_major_fe892a11_01",
+          "scholarship_aae4db18_04",
+          "graduation_requirements_ab41c3f7_01",
+          "credit_gpa_43db151a_01",
+          "academic_calendar_fe07672d_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d015",
+        "query": "GPA 怎么算",
+        "relevant_doc_ids": [
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_retake",
+          "course_drop",
+          "scholarship",
+          "international_exchange"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "course_drop_f222d9fb_01",
+          "scholarship_aae4db18_03",
+          "international_exchange_22e690b9_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d016",
+        "query": "什么时候能抢课啊",
+        "relevant_doc_ids": [
+          "course_selection"
+        ],
+        "retrieved_doc_ids": [
+          "teaching_evaluation",
+          "academic_calendar",
+          "transfer_major",
+          "grade_review",
+          "course_selection"
+        ],
+        "chunk_ids": [
+          "teaching_evaluation_6a9b94ec_01",
+          "academic_calendar_fe07672d_01",
+          "transfer_major_fe892a11_02",
+          "grade_review_4d8c12b8_02",
+          "course_selection_8f228615_01"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "hit_at_3": 0.0,
+        "mrr": 0.2
+      },
+      {
+        "id": "d017",
+        "query": "上完课觉得太水想退掉",
+        "relevant_doc_ids": [
+          "course_drop"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "academic_status",
+          "course_selection",
+          "tuition_payment",
+          "leave_attendance"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_02",
+          "academic_status_ef5c7705_03",
+          "course_selection_8f228615_04",
+          "tuition_payment_8fc7ab7f_04",
+          "leave_attendance_0f4b13a0_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d018",
+        "query": "之前挂了能不能再上一次",
+        "relevant_doc_ids": [
+          "course_retake"
+        ],
+        "retrieved_doc_ids": [
+          "exam_rules",
+          "exam_makeup",
+          "grade_review",
+          "thesis_defense",
+          "course_retake"
+        ],
+        "chunk_ids": [
+          "exam_rules_14167b7e_04",
+          "exam_makeup_9839bad3_03",
+          "grade_review_4d8c12b8_02",
+          "thesis_defense_797100ac_04",
+          "course_retake_0948b628_01"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "hit_at_3": 0.0,
+        "mrr": 0.2
+      },
+      {
+        "id": "d019",
+        "query": "学校给不给钱啊",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "scholarship"
+        ],
+        "retrieved_doc_ids": [
+          "financial_aid",
+          "tuition_payment",
+          "faq",
+          "freshman_guide"
+        ],
+        "chunk_ids": [
+          "financial_aid_2a543031_03",
+          "tuition_payment_8fc7ab7f_03",
+          "faq_1021b2da_04",
+          "freshman_guide_fd5b9cca_06",
+          "financial_aid_2a543031_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d020",
+        "query": "没钱交学费怎么办",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "tuition_payment"
+        ],
+        "retrieved_doc_ids": [
+          "tuition_payment",
+          "faq",
+          "freshman_guide",
+          "financial_aid",
+          "international_exchange"
+        ],
+        "chunk_ids": [
+          "tuition_payment_8fc7ab7f_03",
+          "faq_1021b2da_04",
+          "freshman_guide_fd5b9cca_06",
+          "financial_aid_2a543031_02",
+          "international_exchange_22e690b9_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d021",
+        "query": "宿舍热死了找哪儿",
+        "relevant_doc_ids": [
+          "dorm_repair"
+        ],
+        "retrieved_doc_ids": [
+          "dorm_application",
+          "campus_life",
+          "financial_aid",
+          "internship",
+          "campus_card"
+        ],
+        "chunk_ids": [
+          "dorm_application_dcfd4ed2_02",
+          "campus_life_b03f8aa8_05",
+          "financial_aid_2a543031_06",
+          "internship_4812c8b7_06",
+          "campus_card_eeda4d98_01"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "hit_at_3": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "d022",
+        "query": "校园卡找不到了怎么办",
+        "relevant_doc_ids": [
+          "campus_card"
+        ],
+        "retrieved_doc_ids": [
+          "campus_card",
+          "faq",
+          "shuttle_bus"
+        ],
+        "chunk_ids": [
+          "campus_card_eeda4d98_05",
+          "faq_1021b2da_05",
+          "shuttle_bus_c03998f5_05",
+          "campus_card_eeda4d98_04",
+          "campus_card_eeda4d98_00"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d023",
+        "query": "网连不上找谁",
+        "relevant_doc_ids": [
+          "campus_network"
+        ],
+        "retrieved_doc_ids": [
+          "campus_network",
+          "course_selection",
+          "dorm_repair",
+          "faq"
+        ],
+        "chunk_ids": [
+          "campus_network_92654d2e_04",
+          "course_selection_8f228615_02",
+          "dorm_repair_e2b98dba_05",
+          "faq_1021b2da_05",
+          "campus_network_92654d2e_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d024",
+        "query": "想去图书馆看书什么时候开门",
+        "relevant_doc_ids": [
+          "library_rules"
+        ],
+        "retrieved_doc_ids": [
+          "library_rules",
+          "campus_card",
+          "teaching_evaluation",
+          "academic_calendar"
+        ],
+        "chunk_ids": [
+          "library_rules_546db370_04",
+          "campus_card_eeda4d98_01",
+          "teaching_evaluation_6a9b94ec_01",
+          "academic_calendar_fe07672d_01",
+          "library_rules_546db370_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d025",
+        "query": "校门口那大巴车几点最后一趟",
+        "relevant_doc_ids": [
+          "shuttle_bus"
+        ],
+        "retrieved_doc_ids": [
+          "shuttle_bus",
+          "library_rules",
+          "transfer_major",
+          "academic_calendar"
+        ],
+        "chunk_ids": [
+          "shuttle_bus_c03998f5_03",
+          "library_rules_546db370_01",
+          "transfer_major_fe892a11_02",
+          "academic_calendar_fe07672d_05",
+          "shuttle_bus_c03998f5_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d026",
+        "query": "要开证明去哪儿弄",
+        "relevant_doc_ids": [
+          "certificate_archive"
+        ],
+        "retrieved_doc_ids": [
+          "certificate_archive",
+          "faq",
+          "graduation_requirements",
+          "financial_aid",
+          "course_retake"
+        ],
+        "chunk_ids": [
+          "certificate_archive_41e4b808_01",
+          "faq_1021b2da_06",
+          "graduation_requirements_ab41c3f7_05",
+          "financial_aid_2a543031_06",
+          "course_retake_0948b628_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d027",
+        "query": "想换专业得考啥",
+        "relevant_doc_ids": [
+          "transfer_major"
+        ],
+        "retrieved_doc_ids": [
+          "transfer_major",
+          "minor_dual_degree",
+          "academic_calendar",
+          "credit_gpa",
+          "course_retake"
+        ],
+        "chunk_ids": [
+          "transfer_major_fe892a11_01",
+          "minor_dual_degree_3c4d7e5f_02",
+          "academic_calendar_fe07672d_02",
+          "credit_gpa_43db151a_01",
+          "course_retake_0948b628_04"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d028",
+        "query": "绩点到底是咋算的啊",
+        "relevant_doc_ids": [
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_retake",
+          "leave_attendance",
+          "scholarship",
+          "course_drop"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "leave_attendance_0f4b13a0_02",
+          "scholarship_aae4db18_03",
+          "course_drop_f222d9fb_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d029",
+        "query": "课选多了能不能退",
+        "relevant_doc_ids": [
+          "course_drop"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "course_selection",
+          "faq"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_05",
+          "course_selection_8f228615_01",
+          "faq_1021b2da_01",
+          "course_drop_f222d9fb_04",
+          "course_drop_f222d9fb_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d030",
+        "query": "挂科会不会影响毕业啊",
+        "relevant_doc_ids": [
+          "credit_gpa",
+          "graduation_requirements"
+        ],
+        "retrieved_doc_ids": [
+          "thesis_defense",
+          "graduation_requirements",
+          "minor_dual_degree",
+          "discipline",
+          "exam_makeup"
+        ],
+        "chunk_ids": [
+          "thesis_defense_797100ac_04",
+          "graduation_requirements_ab41c3f7_03",
+          "minor_dual_degree_3c4d7e5f_05",
+          "discipline_674b853c_05",
+          "exam_makeup_9839bad3_04"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d031",
+        "query": "GPA 怎么算 影响保研吗",
+        "relevant_doc_ids": [
+          "academic_status",
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_drop",
+          "scholarship",
+          "course_retake",
+          "graduation_requirements"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_drop_f222d9fb_01",
+          "scholarship_aae4db18_03",
+          "course_retake_0948b628_01",
+          "graduation_requirements_ab41c3f7_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d032",
+        "query": "挂科还有学分吗 能毕业吗",
+        "relevant_doc_ids": [
+          "credit_gpa",
+          "graduation_requirements"
+        ],
+        "retrieved_doc_ids": [
+          "graduation_requirements",
+          "thesis_defense",
+          "course_retake",
+          "exam_makeup",
+          "minor_dual_degree"
+        ],
+        "chunk_ids": [
+          "graduation_requirements_ab41c3f7_03",
+          "thesis_defense_797100ac_04",
+          "course_retake_0948b628_01",
+          "exam_makeup_9839bad3_01",
+          "minor_dual_degree_3c4d7e5f_04"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d033",
+        "query": "转专业怎么申请 有几次机会",
+        "relevant_doc_ids": [
+          "transfer_major"
+        ],
+        "retrieved_doc_ids": [
+          "transfer_major",
+          "thesis_defense",
+          "scholarship",
+          "academic_calendar",
+          "faq"
+        ],
+        "chunk_ids": [
+          "transfer_major_fe892a11_05",
+          "thesis_defense_797100ac_04",
+          "scholarship_aae4db18_04",
+          "academic_calendar_fe07672d_02",
+          "faq_1021b2da_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d034",
+        "query": "奖学金什么时候评 助学金能同时拿吗",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "scholarship"
+        ],
+        "retrieved_doc_ids": [
+          "scholarship",
+          "international_exchange",
+          "financial_aid",
+          "faq",
+          "freshman_guide"
+        ],
+        "chunk_ids": [
+          "scholarship_aae4db18_02",
+          "international_exchange_22e690b9_05",
+          "financial_aid_2a543031_05",
+          "faq_1021b2da_04",
+          "freshman_guide_fd5b9cca_06"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d035",
+        "query": "宿舍空调坏了 找谁修",
+        "relevant_doc_ids": [
+          "dorm_repair"
+        ],
+        "retrieved_doc_ids": [
+          "dorm_repair",
+          "dorm_application"
+        ],
+        "chunk_ids": [
+          "dorm_repair_e2b98dba_04",
+          "dorm_application_dcfd4ed2_02",
+          "dorm_repair_e2b98dba_03",
+          "dorm_repair_e2b98dba_01",
+          "dorm_repair_e2b98dba_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d036",
+        "query": "退课截止到第几周 会不会记 W",
+        "relevant_doc_ids": [
+          "course_drop"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "academic_calendar",
+          "leave_attendance",
+          "transfer_major",
+          "teaching_evaluation"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_01",
+          "academic_calendar_fe07672d_03",
+          "leave_attendance_0f4b13a0_05",
+          "transfer_major_fe892a11_02",
+          "teaching_evaluation_6a9b94ec_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d037",
+        "query": "补考怎么申请 缓考需要什么证明",
+        "relevant_doc_ids": [
+          "exam_makeup"
+        ],
+        "retrieved_doc_ids": [
+          "exam_makeup",
+          "exam_rules",
+          "faq",
+          "graduation_requirements",
+          "grade_review"
+        ],
+        "chunk_ids": [
+          "exam_makeup_9839bad3_02",
+          "exam_rules_14167b7e_04",
+          "faq_1021b2da_02",
+          "graduation_requirements_ab41c3f7_05",
+          "grade_review_4d8c12b8_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d038",
+        "query": "图书馆能占座吗 几点开门",
+        "relevant_doc_ids": [
+          "library_rules"
+        ],
+        "retrieved_doc_ids": [
+          "library_rules",
+          "campus_card",
+          "exam_rules",
+          "financial_aid"
+        ],
+        "chunk_ids": [
+          "library_rules_546db370_04",
+          "campus_card_eeda4d98_01",
+          "exam_rules_14167b7e_01",
+          "financial_aid_2a543031_04",
+          "library_rules_546db370_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d039",
+        "query": "校车从哪坐 末班车几点",
+        "relevant_doc_ids": [
+          "shuttle_bus"
+        ],
+        "retrieved_doc_ids": [
+          "shuttle_bus",
+          "academic_calendar",
+          "library_rules"
+        ],
+        "chunk_ids": [
+          "shuttle_bus_c03998f5_03",
+          "academic_calendar_fe07672d_05",
+          "library_rules_546db370_01",
+          "shuttle_bus_c03998f5_01",
+          "shuttle_bus_c03998f5_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d040",
+        "query": "在读证明怎么开 成绩单去哪拿",
+        "relevant_doc_ids": [
+          "certificate_archive"
+        ],
+        "retrieved_doc_ids": [
+          "certificate_archive",
+          "faq",
+          "credit_gpa",
+          "grade_review",
+          "contact_directory"
+        ],
+        "chunk_ids": [
+          "certificate_archive_41e4b808_01",
+          "faq_1021b2da_06",
+          "credit_gpa_43db151a_03",
+          "grade_review_4d8c12b8_03",
+          "contact_directory_873a35dc_06"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d041",
+        "query": "退课会不会记 W",
+        "relevant_doc_ids": [
+          "course_drop"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "leave_attendance",
+          "academic_status",
+          "tuition_payment",
+          "academic_calendar"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_01",
+          "leave_attendance_0f4b13a0_05",
+          "academic_status_ef5c7705_03",
+          "tuition_payment_8fc7ab7f_04",
+          "academic_calendar_fe07672d_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d042",
+        "query": "补考怎么申请",
+        "relevant_doc_ids": [
+          "exam_makeup"
+        ],
+        "retrieved_doc_ids": [
+          "exam_makeup",
+          "exam_rules",
+          "faq",
+          "graduation_requirements",
+          "grade_review"
+        ],
+        "chunk_ids": [
+          "exam_makeup_9839bad3_02",
+          "exam_rules_14167b7e_04",
+          "faq_1021b2da_02",
+          "graduation_requirements_ab41c3f7_05",
+          "grade_review_4d8c12b8_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d043",
+        "query": "退课影响 GPA 吗 挂科还有学分吗",
+        "relevant_doc_ids": [
+          "course_drop",
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "course_retake",
+          "graduation_requirements",
+          "credit_gpa",
+          "international_exchange"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_01",
+          "course_retake_0948b628_01",
+          "graduation_requirements_ab41c3f7_03",
+          "credit_gpa_43db151a_02",
+          "international_exchange_22e690b9_04"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d044",
+        "query": "转专业之后绩点怎么算 影响保研吗",
+        "relevant_doc_ids": [
+          "academic_status",
+          "credit_gpa",
+          "transfer_major"
+        ],
+        "retrieved_doc_ids": [
+          "transfer_major",
+          "credit_gpa",
+          "course_retake",
+          "course_drop",
+          "graduation_requirements"
+        ],
+        "chunk_ids": [
+          "transfer_major_fe892a11_05",
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "course_drop_f222d9fb_01",
+          "graduation_requirements_ab41c3f7_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.6666666666666666,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d045",
+        "query": "GPA 不够能毕业吗 挂科还有学分吗",
+        "relevant_doc_ids": [
+          "credit_gpa",
+          "graduation_requirements"
+        ],
+        "retrieved_doc_ids": [
+          "course_retake",
+          "graduation_requirements",
+          "credit_gpa",
+          "minor_dual_degree",
+          "course_drop"
+        ],
+        "chunk_ids": [
+          "course_retake_0948b628_01",
+          "graduation_requirements_ab41c3f7_03",
+          "credit_gpa_43db151a_02",
+          "minor_dual_degree_3c4d7e5f_02",
+          "course_drop_f222d9fb_01"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d046",
+        "query": "助学金和奖学金能同时拿吗 学费怎么交",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "scholarship",
+          "tuition_payment"
+        ],
+        "retrieved_doc_ids": [
+          "tuition_payment",
+          "faq",
+          "scholarship",
+          "international_exchange",
+          "freshman_guide"
+        ],
+        "chunk_ids": [
+          "tuition_payment_8fc7ab7f_05",
+          "faq_1021b2da_04",
+          "scholarship_aae4db18_04",
+          "international_exchange_22e690b9_05",
+          "freshman_guide_fd5b9cca_06"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.6666666666666666,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d047",
+        "query": "宿舍空调坏了怎么报修 换宿舍要什么理由",
+        "relevant_doc_ids": [
+          "dorm_application",
+          "dorm_repair"
+        ],
+        "retrieved_doc_ids": [
+          "dorm_application",
+          "dorm_repair",
+          "classroom_booking"
+        ],
+        "chunk_ids": [
+          "dorm_application_dcfd4ed2_02",
+          "dorm_repair_e2b98dba_04",
+          "classroom_booking_8f2645ea_05",
+          "dorm_repair_e2b98dba_03",
+          "dorm_application_dcfd4ed2_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d048",
+        "query": "补考怎么申请 考试能带计算器吗",
+        "relevant_doc_ids": [
+          "exam_makeup",
+          "exam_rules"
+        ],
+        "retrieved_doc_ids": [
+          "exam_rules",
+          "exam_makeup",
+          "faq",
+          "course_retake"
+        ],
+        "chunk_ids": [
+          "exam_rules_14167b7e_04",
+          "exam_makeup_9839bad3_02",
+          "faq_1021b2da_02",
+          "course_retake_0948b628_04",
+          "exam_makeup_9839bad3_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d049",
+        "query": "绩点怎么算 重修怎么收费",
+        "relevant_doc_ids": [
+          "course_retake",
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "course_retake",
+          "credit_gpa",
+          "minor_dual_degree",
+          "exam_makeup",
+          "course_drop"
+        ],
+        "chunk_ids": [
+          "course_retake_0948b628_01",
+          "credit_gpa_43db151a_02",
+          "minor_dual_degree_3c4d7e5f_03",
+          "exam_makeup_9839bad3_01",
+          "course_drop_f222d9fb_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d050",
+        "query": "校园卡丢了怎么挂失 校园网密码忘了怎么办",
+        "relevant_doc_ids": [
+          "campus_card",
+          "campus_network"
+        ],
+        "retrieved_doc_ids": [
+          "campus_card",
+          "faq",
+          "course_selection",
+          "campus_network"
+        ],
+        "chunk_ids": [
+          "campus_card_eeda4d98_04",
+          "faq_1021b2da_05",
+          "course_selection_8f228615_02",
+          "campus_network_92654d2e_01",
+          "campus_card_eeda4d98_05"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.5,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d051",
+        "query": "图书馆几点开门 校车末班车几点",
+        "relevant_doc_ids": [
+          "library_rules",
+          "shuttle_bus"
+        ],
+        "retrieved_doc_ids": [
+          "shuttle_bus",
+          "library_rules",
+          "academic_calendar",
+          "campus_card"
+        ],
+        "chunk_ids": [
+          "shuttle_bus_c03998f5_03",
+          "library_rules_546db370_01",
+          "academic_calendar_fe07672d_05",
+          "campus_card_eeda4d98_01",
+          "shuttle_bus_c03998f5_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d052",
+        "query": "GPA 怎么算 学分不够能毕业吗 挂科影响保研吗",
+        "relevant_doc_ids": [
+          "academic_status",
+          "credit_gpa",
+          "graduation_requirements"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_retake",
+          "course_drop",
+          "graduation_requirements",
+          "minor_dual_degree"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "course_drop_f222d9fb_01",
+          "graduation_requirements_ab41c3f7_02",
+          "minor_dual_degree_3c4d7e5f_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.3333333333333333,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d053",
+        "query": "退课记不记 W 影响 GPA 吗 挂科还有学分吗",
+        "relevant_doc_ids": [
+          "course_drop",
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "course_retake",
+          "credit_gpa",
+          "graduation_requirements",
+          "international_exchange"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_01",
+          "course_retake_0948b628_01",
+          "credit_gpa_43db151a_02",
+          "graduation_requirements_ab41c3f7_03",
+          "international_exchange_22e690b9_04"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d054",
+        "query": "GPA 不够能毕业吗 影响保研吗 挂科怎么算",
+        "relevant_doc_ids": [
+          "academic_status",
+          "credit_gpa",
+          "graduation_requirements"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_retake",
+          "graduation_requirements",
+          "course_drop",
+          "exam_makeup"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "graduation_requirements_ab41c3f7_02",
+          "course_drop_f222d9fb_01",
+          "exam_makeup_9839bad3_01"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 0.6666666666666666,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d055",
+        "query": "国家奖学金什么时候评 助学金能同时拿吗 学费怎么交",
+        "relevant_doc_ids": [
+          "financial_aid",
+          "scholarship",
+          "tuition_payment"
+        ],
+        "retrieved_doc_ids": [
+          "faq",
+          "scholarship",
+          "international_exchange",
+          "tuition_payment",
+          "financial_aid"
+        ],
+        "chunk_ids": [
+          "faq_1021b2da_04",
+          "scholarship_aae4db18_02",
+          "international_exchange_22e690b9_05",
+          "tuition_payment_8fc7ab7f_05",
+          "financial_aid_2a543031_02"
+        ],
+        "precision_at_1": 0.0,
+        "recall_at_3": 0.3333333333333333,
+        "hit_at_3": 1.0,
+        "mrr": 0.5
+      },
+      {
+        "id": "d056",
+        "query": "GPA咋算啊?",
+        "relevant_doc_ids": [
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "credit_gpa",
+          "course_retake",
+          "course_drop",
+          "scholarship",
+          "international_exchange"
+        ],
+        "chunk_ids": [
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "course_drop_f222d9fb_01",
+          "scholarship_aae4db18_03",
+          "international_exchange_22e690b9_02"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "d057",
+        "query": "退课会W吗 gpa怎么算 挂科学分?",
+        "relevant_doc_ids": [
+          "course_drop",
+          "credit_gpa"
+        ],
+        "retrieved_doc_ids": [
+          "course_drop",
+          "credit_gpa",
+          "course_retake",
+          "graduation_requirements",
+          "scholarship"
+        ],
+        "chunk_ids": [
+          "course_drop_f222d9fb_01",
+          "credit_gpa_43db151a_02",
+          "course_retake_0948b628_01",
+          "graduation_requirements_ab41c3f7_03",
+          "scholarship_aae4db18_03"
+        ],
+        "precision_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "hit_at_3": 1.0,
+        "mrr": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,4695 @@
+{
+  "generated_at": "2026-12-13T11:21:21.813162+00:00",
+  "environment": {
+    "chunk_count": 232,
+    "document_count": 36,
+    "corpus_sha256": "b717f0deb141926856836a9cbc4875deeda785d5a7b02c71decf5d2bee239693",
+    "embedding": "BAAI/bge-base-zh-v1.5",
+    "reranker": "BAAI/bge-reranker-base",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "max_length": 512
+  },
+  "holdout_sha256": "6464fbc00b98a59180fa97f3b04863442cc941166803dde72e4c1ed01d768d26",
+  "dev_sha256": "1348cdff39fc8d3ae0a321bed7a82614ca99711eee8894392d2ddef7f7a9f802",
+  "selected": {
+    "config": {
+      "lexical_weight": 0.0,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    "objective": 0.8429239766081872,
+    "n": 57,
+    "precision_at_1": 0.8245614035087719,
+    "recall_at_3": 0.8362573099415205,
+    "hit_at_3": 0.9473684210526315,
+    "mrr": 0.8929824561403509,
+    "dev_sha256": "1348cdff39fc8d3ae0a321bed7a82614ca99711eee8894392d2ddef7f7a9f802",
+    "holdout_sha256": "6464fbc00b98a59180fa97f3b04863442cc941166803dde72e4c1ed01d768d26",
+    "selected_at": "2026-12-13T11:16:22.785140+00:00",
+    "holdout_used_for_selection": false
+  },
+  "results": {
+    "bm25": {
+      "n": 48,
+      "precision_at_1": 0.8125,
+      "recall_at_3": 0.8958333333333334,
+      "hit_at_3": 0.9583333333333334,
+      "mrr": 0.8868055555555556,
+      "cases": [
+        {
+          "id": "h001",
+          "query": "按照示例校历，春季运动会和转专业申请通常安排在哪个月？",
+          "relevant_doc_ids": [
+            "academic_calendar"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "scholarship",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_02",
+            "academic_calendar_fe07672d_03",
+            "scholarship_aae4db18_04",
+            "academic_calendar_fe07672d_05",
+            "transfer_major_fe892a11_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h002",
+          "query": "退伍以后还能保留两年学籍吗，保留期间需要注册缴学费吗？",
+          "relevant_doc_ids": [
+            "academic_status"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "transfer_major",
+            "scholarship",
+            "campus_card",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_04",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "campus_card_eeda4d98_05",
+            "tuition_payment_8fc7ab7f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h003",
+          "query": "卡补好后原来的余额多久能过去，现场制卡大概要等多久？",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "academic_status",
+            "tuition_payment",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_05",
+            "academic_status_ef5c7705_04",
+            "tuition_payment_8fc7ab7f_02",
+            "club_activities_42294969_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h004",
+          "query": "快递放在驿站一个多星期没拿会怎样，驿站晚上几点关？",
+          "relevant_doc_ids": [
+            "campus_life"
+          ],
+          "retrieved_doc_ids": [
+            "campus_life",
+            "minor_dual_degree",
+            "shuttle_bus",
+            "teaching_evaluation",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "campus_life_b03f8aa8_04",
+            "minor_dual_degree_3c4d7e5f_03",
+            "shuttle_bus_c03998f5_04",
+            "teaching_evaluation_6a9b94ec_05",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h005",
+          "query": "宿舍网流量超额后是断网还是降速，下个月会恢复吗？",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "freshman_guide",
+            "dorm_application",
+            "tuition_payment",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_02",
+            "freshman_guide_fd5b9cca_07",
+            "dorm_application_dcfd4ed2_04",
+            "tuition_payment_8fc7ab7f_05",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h006",
+          "query": "留学要密封的成绩单，能申请吗，每份需要多少钱？",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "scholarship",
+            "campus_card",
+            "transfer_major",
+            "certificate_archive"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_02",
+            "scholarship_aae4db18_04",
+            "campus_card_eeda4d98_05",
+            "transfer_major_fe892a11_05",
+            "certificate_archive_41e4b808_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.2
+        },
+        {
+          "id": "h007",
+          "query": "社团借教室三次爽约，会被停用多久？",
+          "relevant_doc_ids": [
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "classroom_booking",
+            "club_activities",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "classroom_booking_8f2645ea_01",
+            "club_activities_42294969_03",
+            "library_rules_546db370_02",
+            "classroom_booking_8f2645ea_04",
+            "club_activities_42294969_07"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h008",
+          "query": "协会准备办两百多人参加的活动，除了团委备案还要走什么审批？",
+          "relevant_doc_ids": [
+            "club_activities"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "classroom_booking",
+            "leave_attendance",
+            "faq"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_03",
+            "classroom_booking_8f2645ea_05",
+            "club_activities_42294969_02",
+            "leave_attendance_0f4b13a0_03",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h009",
+          "query": "同一项目拿了不同级别奖能重复领钱吗，创新学分最多认多少？",
+          "relevant_doc_ids": [
+            "competition_innovation"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "course_selection",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_01",
+            "competition_innovation_6b5956e0_04",
+            "competition_innovation_6b5956e0_02",
+            "course_selection_8f228615_03",
+            "course_drop_f222d9fb_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h010",
+          "query": "学生服务大厅中午关门吗，下午最晚几点能办业务？",
+          "relevant_doc_ids": [
+            "contact_directory"
+          ],
+          "retrieved_doc_ids": [
+            "contact_directory",
+            "library_rules",
+            "course_selection",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "contact_directory_873a35dc_05",
+            "library_rules_546db370_06",
+            "contact_directory_873a35dc_06",
+            "course_selection_8f228615_05",
+            "tuition_payment_8fc7ab7f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h011",
+          "query": "我生病修不了课，特殊退课要哪种医院的证明，受两门上限限制吗？",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "freshman_guide",
+            "leave_attendance",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_02",
+            "freshman_guide_fd5b9cca_05",
+            "leave_attendance_0f4b13a0_01",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h012",
+          "query": "已经考过更高层次的课想免修，原成绩至少多少，哪周递申请？",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "grade_review",
+            "academic_status",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_03",
+            "grade_review_4d8c12b8_05",
+            "academic_status_ef5c7705_02",
+            "course_retake_0948b628_01",
+            "exam_makeup_9839bad3_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h013",
+          "query": "我还没通过先修课，能直接抢后续课程吗？",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "freshman_guide",
+            "dorm_repair",
+            "course_drop",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "freshman_guide_fd5b9cca_07",
+            "dorm_repair_e2b98dba_06",
+            "course_drop_f222d9fb_02",
+            "course_selection_8f228615_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.2
+        },
+        {
+          "id": "h014",
+          "query": "这学期挂了六学分会被预警吗，绩点低到多少也会触发？",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "tuition_payment",
+            "teaching_evaluation",
+            "campus_card",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_04",
+            "tuition_payment_8fc7ab7f_05",
+            "teaching_evaluation_6a9b94ec_05",
+            "campus_card_eeda4d98_05",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h015",
+          "query": "收到处分后申诉时处分会暂停执行吗？",
+          "relevant_doc_ids": [
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "discipline",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_03",
+            "discipline_674b853c_03",
+            "exam_rules_14167b7e_05",
+            "discipline_674b853c_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h016",
+          "query": "我想中途退宿，以后还给我保留原床位吗？",
+          "relevant_doc_ids": [
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "course_drop",
+            "faq",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_03",
+            "dorm_application_dcfd4ed2_02",
+            "course_drop_f222d9fb_02",
+            "faq_1021b2da_01",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h017",
+          "query": "半夜水管爆了该怎么报修，紧急水电故障多久响应和修完？",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "campus_network",
+            "faq"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_02",
+            "dorm_repair_e2b98dba_06",
+            "dorm_repair_e2b98dba_01",
+            "campus_network_92654d2e_04",
+            "faq_1021b2da_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h018",
+          "query": "补考跟批准的缓考撞在一起，应该先参加哪一个？",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_04",
+            "exam_makeup_9839bad3_01",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h019",
+          "query": "考试刚开始二十分钟我能提前交卷离开吗？",
+          "relevant_doc_ids": [
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "library_rules",
+            "exam_rules",
+            "exam_makeup",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_07",
+            "library_rules_546db370_05",
+            "exam_rules_14167b7e_01",
+            "exam_makeup_9839bad3_04",
+            "international_exchange_22e690b9_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "id": "h020",
+          "query": "除了教务系统，能在云海大学小程序里看到课表吗？",
+          "relevant_doc_ids": [
+            "faq"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "campus_card",
+            "course_drop",
+            "campus_network"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_01",
+            "campus_card_eeda4d98_03",
+            "faq_1021b2da_05",
+            "course_drop_f222d9fb_02",
+            "campus_network_92654d2e_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h021",
+          "query": "想做校内勤工助学，一个月最多可以排多少小时？",
+          "relevant_doc_ids": [
+            "financial_aid"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "competition_innovation",
+            "transfer_major",
+            "club_activities",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_04",
+            "competition_innovation_6b5956e0_04",
+            "transfer_major_fe892a11_04",
+            "club_activities_42294969_01",
+            "minor_dual_degree_3c4d7e5f_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h022",
+          "query": "新生身体原因不能参加军训，要怎么申请免训或缓训？",
+          "relevant_doc_ids": [
+            "freshman_guide"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "exam_makeup",
+            "exam_rules",
+            "faq",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_05",
+            "exam_makeup_9839bad3_02",
+            "exam_rules_14167b7e_04",
+            "faq_1021b2da_02",
+            "dorm_application_dcfd4ed2_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h023",
+          "query": "觉得主观题给分太严，能通过成绩复核要求重新阅卷吗？",
+          "relevant_doc_ids": [
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "transfer_major",
+            "graduation_requirements",
+            "faq",
+            "lab_safety"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_01",
+            "transfer_major_fe892a11_05",
+            "graduation_requirements_ab41c3f7_02",
+            "faq_1021b2da_02",
+            "lab_safety_b1e66c37_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h024",
+          "query": "已经满足毕业要求，但论文只有及格不到七十分，能拿学位吗？",
+          "relevant_doc_ids": [
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "thesis_defense",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "thesis_defense_797100ac_05",
+            "graduation_requirements_ab41c3f7_01",
+            "minor_dual_degree_3c4d7e5f_05",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h025",
+          "query": "交换期间的课没提前审批，回来还能认学分吗？",
+          "relevant_doc_ids": [
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "transfer_major",
+            "freshman_guide",
+            "credit_gpa",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_05",
+            "freshman_guide_fd5b9cca_07",
+            "credit_gpa_43db151a_01",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h026",
+          "query": "自己找单位实习没有事前审批，交了实习报告还能认学分吗？",
+          "relevant_doc_ids": [
+            "internship"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_02",
+            "internship_4812c8b7_03",
+            "internship_4812c8b7_01",
+            "internship_4812c8b7_04",
+            "transfer_major_fe892a11_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h027",
+          "query": "进实验室之前的安全考试要达到多少分，还得签什么？",
+          "relevant_doc_ids": [
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "lab_safety",
+            "freshman_guide",
+            "leave_attendance",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "lab_safety_b1e66c37_01",
+            "freshman_guide_fd5b9cca_04",
+            "leave_attendance_0f4b13a0_02",
+            "graduation_requirements_ab41c3f7_02",
+            "lab_safety_b1e66c37_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h028",
+          "query": "请假结束之后最迟什么时候销假，不办会怎样？",
+          "relevant_doc_ids": [
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "leave_attendance",
+            "faq",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "leave_attendance_0f4b13a0_04",
+            "faq_1021b2da_02",
+            "faq_1021b2da_03",
+            "faq_1021b2da_04",
+            "teaching_evaluation_6a9b94ec_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h029",
+          "query": "借的书被别人预约了还能续借吗，超期罚款封顶多少？",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "campus_card",
+            "transfer_major",
+            "faq"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_02",
+            "campus_card_eeda4d98_05",
+            "transfer_major_fe892a11_05",
+            "faq_1021b2da_05",
+            "library_rules_546db370_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h030",
+          "query": "双学位没修完但学分已满足辅修，能换成辅修证书吗？",
+          "relevant_doc_ids": [
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_04",
+            "minor_dual_degree_3c4d7e5f_05",
+            "minor_dual_degree_3c4d7e5f_03",
+            "minor_dual_degree_3c4d7e5f_01",
+            "graduation_requirements_ab41c3f7_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h031",
+          "query": "转了专业那一年，奖学金按原专业还是新专业评？",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_01",
+            "academic_calendar_fe07672d_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h032",
+          "query": "周末校区班车隔多久一班，没带实体卡还能坐吗？",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "transfer_major",
+            "dorm_repair",
+            "minor_dual_degree",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_01",
+            "transfer_major_fe892a11_05",
+            "dorm_repair_e2b98dba_06",
+            "minor_dual_degree_3c4d7e5f_05",
+            "scholarship_aae4db18_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h033",
+          "query": "给老师提交评教后还能改吗，老师能看到是谁填的吗？",
+          "relevant_doc_ids": [
+            "teaching_evaluation"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "teaching_evaluation",
+            "scholarship",
+            "dorm_repair",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "teaching_evaluation_6a9b94ec_05",
+            "scholarship_aae4db18_04",
+            "dorm_repair_e2b98dba_06",
+            "campus_card_eeda4d98_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h034",
+          "query": "第一次论文答辩没过，还有多久可以修改后申请第二次？",
+          "relevant_doc_ids": [
+            "thesis_defense"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "tuition_payment",
+            "thesis_defense",
+            "exam_makeup",
+            "campus_network"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_07",
+            "tuition_payment_8fc7ab7f_05",
+            "thesis_defense_797100ac_04",
+            "exam_makeup_9839bad3_04",
+            "campus_network_92654d2e_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.3333333333333333
+        },
+        {
+          "id": "h035",
+          "query": "转专业第一志愿没考过，同批次能否参加第二志愿考核？",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "club_activities",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_03",
+            "club_activities_42294969_04",
+            "transfer_major_fe892a11_01",
+            "minor_dual_degree_3c4d7e5f_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h036",
+          "query": "学费缓缴最多能缓多久，退费审核后多久回原账户？",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "course_drop",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_04",
+            "course_drop_f222d9fb_05",
+            "course_drop_f222d9fb_02",
+            "tuition_payment_8fc7ab7f_03",
+            "dorm_repair_e2b98dba_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h037",
+          "query": "课冲突想免听，免听后还要考试吗，中期退课又会不会影响绩点？",
+          "relevant_doc_ids": [
+            "course_drop",
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "course_drop",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_05",
+            "course_drop_f222d9fb_04",
+            "teaching_evaluation_6a9b94ec_05",
+            "course_drop_f222d9fb_02",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h038",
+          "query": "想申请双学位但怕学分影响主修，双学位要多少学分，本科毕业还要满足什么？",
+          "relevant_doc_ids": [
+            "graduation_requirements",
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_02",
+            "minor_dual_degree_3c4d7e5f_04",
+            "minor_dual_degree_3c4d7e5f_05",
+            "minor_dual_degree_3c4d7e5f_03",
+            "course_drop_f222d9fb_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h039",
+          "query": "去交换学校的课程怎么提前做学分认定，密封英文成绩单在哪开？",
+          "relevant_doc_ids": [
+            "certificate_archive",
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "internship",
+            "transfer_major",
+            "minor_dual_degree",
+            "certificate_archive"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "internship_4812c8b7_05",
+            "transfer_major_fe892a11_04",
+            "minor_dual_degree_3c4d7e5f_04",
+            "certificate_archive_41e4b808_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h040",
+          "query": "毕业退宿要交回哪些东西，校园卡里剩下的钱可以退吗？",
+          "relevant_doc_ids": [
+            "campus_card",
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "minor_dual_degree",
+            "tuition_payment",
+            "course_drop",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "minor_dual_degree_3c4d7e5f_05",
+            "tuition_payment_8fc7ab7f_05",
+            "course_drop_f222d9fb_05",
+            "dorm_application_dcfd4ed2_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h041",
+          "query": "参赛获奖能认多少创新学分，这些学分能抵哪类毕业学分？",
+          "relevant_doc_ids": [
+            "competition_innovation",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "course_drop",
+            "graduation_requirements",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_04",
+            "competition_innovation_6b5956e0_01",
+            "course_drop_f222d9fb_05",
+            "graduation_requirements_ab41c3f7_01",
+            "credit_gpa_43db151a_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h042",
+          "query": "校外打开教务系统前怎么连 VPN，借多媒体教室又要提前几天申请？",
+          "relevant_doc_ids": [
+            "campus_network",
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "classroom_booking",
+            "course_selection",
+            "club_activities",
+            "faq"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_03",
+            "classroom_booking_8f2645ea_04",
+            "course_selection_8f228615_02",
+            "club_activities_42294969_03",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h043",
+          "query": "想加入学生组织，要满足什么绩点要求，留校察看期间能不能当干部？",
+          "relevant_doc_ids": [
+            "club_activities",
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "discipline",
+            "graduation_requirements",
+            "course_retake",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "discipline_674b853c_05",
+            "graduation_requirements_ab41c3f7_02",
+            "graduation_requirements_ab41c3f7_01",
+            "course_retake_0948b628_03",
+            "club_activities_42294969_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h044",
+          "query": "因病休学后复学要什么康复材料，没跟上培养方案的课程怎么补修？",
+          "relevant_doc_ids": [
+            "academic_status",
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "course_retake",
+            "faq",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_02",
+            "course_retake_0948b628_02",
+            "faq_1021b2da_03",
+            "transfer_major_fe892a11_04",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h045",
+          "query": "逾期没申请缓考按什么处理，之后还能参加普通补考吗？",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "exam_rules",
+            "exam_makeup",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_04",
+            "freshman_guide_fd5b9cca_07"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h046",
+          "query": "想申请生源地贷款缴住宿费，最高能贷多少，到账后会自动扣欠费吗？",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "financial_aid",
+            "certificate_archive",
+            "exam_makeup",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "financial_aid_2a543031_03",
+            "certificate_archive_41e4b808_02",
+            "exam_makeup_9839bad3_04",
+            "course_selection_8f228615_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h047",
+          "query": "假期准备自主实习，要先交哪些材料，进实验室做项目又要过什么准入考试？",
+          "relevant_doc_ids": [
+            "internship",
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "lab_safety",
+            "internship",
+            "faq",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "lab_safety_b1e66c37_01",
+            "internship_4812c8b7_02",
+            "internship_4812c8b7_01",
+            "faq_1021b2da_02",
+            "freshman_guide_fd5b9cca_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h048",
+          "query": "课程复核认为加分算错了该怎么申诉，如果是处分决定不服又向谁申诉？",
+          "relevant_doc_ids": [
+            "discipline",
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "discipline",
+            "exam_rules",
+            "faq",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_04",
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05",
+            "faq_1021b2da_02",
+            "credit_gpa_43db151a_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    },
+    "dense": {
+      "n": 48,
+      "precision_at_1": 0.9166666666666666,
+      "recall_at_3": 0.9375,
+      "hit_at_3": 0.9791666666666666,
+      "mrr": 0.9479166666666666,
+      "cases": [
+        {
+          "id": "h001",
+          "query": "按照示例校历，春季运动会和转专业申请通常安排在哪个月？",
+          "relevant_doc_ids": [
+            "academic_calendar"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_02",
+            "academic_calendar_fe07672d_05",
+            "academic_calendar_fe07672d_03",
+            "academic_calendar_fe07672d_04",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h002",
+          "query": "退伍以后还能保留两年学籍吗，保留期间需要注册缴学费吗？",
+          "relevant_doc_ids": [
+            "academic_status"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "course_retake",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_04",
+            "academic_status_ef5c7705_01",
+            "academic_status_ef5c7705_00",
+            "course_retake_0948b628_03",
+            "tuition_payment_8fc7ab7f_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h003",
+          "query": "卡补好后原来的余额多久能过去，现场制卡大概要等多久？",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "campus_card_eeda4d98_00",
+            "leave_attendance_0f4b13a0_04",
+            "campus_card_eeda4d98_05",
+            "campus_card_eeda4d98_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h004",
+          "query": "快递放在驿站一个多星期没拿会怎样，驿站晚上几点关？",
+          "relevant_doc_ids": [
+            "campus_life"
+          ],
+          "retrieved_doc_ids": [
+            "campus_life",
+            "leave_attendance",
+            "dorm_repair",
+            "classroom_booking"
+          ],
+          "chunk_ids": [
+            "campus_life_b03f8aa8_04",
+            "leave_attendance_0f4b13a0_04",
+            "dorm_repair_e2b98dba_05",
+            "dorm_repair_e2b98dba_02",
+            "classroom_booking_8f2645ea_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h005",
+          "query": "宿舍网流量超额后是断网还是降速，下个月会恢复吗？",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "dorm_repair",
+            "dorm_application"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_02",
+            "campus_network_92654d2e_04",
+            "dorm_repair_e2b98dba_05",
+            "dorm_application_dcfd4ed2_04",
+            "campus_network_92654d2e_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h006",
+          "query": "留学要密封的成绩单，能申请吗，每份需要多少钱？",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "international_exchange",
+            "scholarship",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "international_exchange_22e690b9_02",
+            "scholarship_aae4db18_01",
+            "grade_review_4d8c12b8_02",
+            "international_exchange_22e690b9_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h007",
+          "query": "社团借教室三次爽约，会被停用多久？",
+          "relevant_doc_ids": [
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "classroom_booking",
+            "library_rules",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "classroom_booking_8f2645ea_05",
+            "classroom_booking_8f2645ea_03",
+            "library_rules_546db370_04",
+            "library_rules_546db370_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h008",
+          "query": "协会准备办两百多人参加的活动，除了团委备案还要走什么审批？",
+          "relevant_doc_ids": [
+            "club_activities"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "classroom_booking",
+            "academic_status",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_03",
+            "club_activities_42294969_06",
+            "classroom_booking_8f2645ea_02",
+            "academic_status_ef5c7705_05",
+            "freshman_guide_fd5b9cca_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h009",
+          "query": "同一项目拿了不同级别奖能重复领钱吗，创新学分最多认多少？",
+          "relevant_doc_ids": [
+            "competition_innovation"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "scholarship",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_01",
+            "competition_innovation_6b5956e0_04",
+            "scholarship_aae4db18_01",
+            "scholarship_aae4db18_03",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h010",
+          "query": "学生服务大厅中午关门吗，下午最晚几点能办业务？",
+          "relevant_doc_ids": [
+            "contact_directory"
+          ],
+          "retrieved_doc_ids": [
+            "contact_directory",
+            "course_selection",
+            "transfer_major",
+            "teaching_evaluation",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "contact_directory_873a35dc_05",
+            "course_selection_8f228615_05",
+            "transfer_major_fe892a11_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "campus_card_eeda4d98_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h011",
+          "query": "我生病修不了课，特殊退课要哪种医院的证明，受两门上限限制吗？",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "grade_review",
+            "course_retake",
+            "academic_status"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "grade_review_4d8c12b8_02",
+            "course_retake_0948b628_04",
+            "academic_status_ef5c7705_01",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h012",
+          "query": "已经考过更高层次的课想免修，原成绩至少多少，哪周递申请？",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "course_retake",
+            "leave_attendance",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_02",
+            "course_retake_0948b628_04",
+            "course_retake_0948b628_03",
+            "leave_attendance_0f4b13a0_03",
+            "teaching_evaluation_6a9b94ec_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h013",
+          "query": "我还没通过先修课，能直接抢后续课程吗？",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "course_retake",
+            "leave_attendance",
+            "grade_review",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_01",
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "grade_review_4d8c12b8_02",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "h014",
+          "query": "这学期挂了六学分会被预警吗，绩点低到多少也会触发？",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "grade_review",
+            "exam_rules",
+            "discipline",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_04",
+            "grade_review_4d8c12b8_02",
+            "exam_rules_14167b7e_03",
+            "discipline_674b853c_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h015",
+          "query": "收到处分后申诉时处分会暂停执行吗？",
+          "relevant_doc_ids": [
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "discipline",
+            "exam_rules",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_04",
+            "discipline_674b853c_05",
+            "discipline_674b853c_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h016",
+          "query": "我想中途退宿，以后还给我保留原床位吗？",
+          "relevant_doc_ids": [
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "course_drop",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_03",
+            "dorm_application_dcfd4ed2_02",
+            "course_drop_f222d9fb_04",
+            "dorm_repair_e2b98dba_00",
+            "dorm_application_dcfd4ed2_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h017",
+          "query": "半夜水管爆了该怎么报修，紧急水电故障多久响应和修完？",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "campus_network",
+            "lab_safety"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_02",
+            "campus_network_92654d2e_04",
+            "dorm_repair_e2b98dba_05",
+            "dorm_repair_e2b98dba_06",
+            "lab_safety_b1e66c37_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h018",
+          "query": "补考跟批准的缓考撞在一起，应该先参加哪一个？",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_04",
+            "exam_makeup_9839bad3_01",
+            "course_retake_0948b628_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h019",
+          "query": "考试刚开始二十分钟我能提前交卷离开吗？",
+          "relevant_doc_ids": [
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_01",
+            "exam_rules_14167b7e_05",
+            "exam_rules_14167b7e_02",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h020",
+          "query": "除了教务系统，能在云海大学小程序里看到课表吗？",
+          "relevant_doc_ids": [
+            "faq"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "contact_directory",
+            "teaching_evaluation"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_01",
+            "contact_directory_873a35dc_06",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_01",
+            "teaching_evaluation_6a9b94ec_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h021",
+          "query": "想做校内勤工助学，一个月最多可以排多少小时？",
+          "relevant_doc_ids": [
+            "financial_aid"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "club_activities",
+            "leave_attendance",
+            "internship"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_04",
+            "financial_aid_2a543031_05",
+            "club_activities_42294969_04",
+            "leave_attendance_0f4b13a0_01",
+            "internship_4812c8b7_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h022",
+          "query": "新生身体原因不能参加军训，要怎么申请免训或缓训？",
+          "relevant_doc_ids": [
+            "freshman_guide"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "course_retake",
+            "exam_makeup",
+            "academic_status",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_05",
+            "course_retake_0948b628_03",
+            "exam_makeup_9839bad3_02",
+            "academic_status_ef5c7705_01",
+            "leave_attendance_0f4b13a0_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h023",
+          "query": "觉得主观题给分太严，能通过成绩复核要求重新阅卷吗？",
+          "relevant_doc_ids": [
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_01",
+            "grade_review_4d8c12b8_05",
+            "grade_review_4d8c12b8_02",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h024",
+          "query": "已经满足毕业要求，但论文只有及格不到七十分，能拿学位吗？",
+          "relevant_doc_ids": [
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "thesis_defense",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "thesis_defense_797100ac_04",
+            "thesis_defense_797100ac_05",
+            "scholarship_aae4db18_03",
+            "graduation_requirements_ab41c3f7_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h025",
+          "query": "交换期间的课没提前审批，回来还能认学分吗？",
+          "relevant_doc_ids": [
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "transfer_major",
+            "course_retake",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_04",
+            "transfer_major_fe892a11_02",
+            "course_retake_0948b628_02",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h026",
+          "query": "自己找单位实习没有事前审批，交了实习报告还能认学分吗？",
+          "relevant_doc_ids": [
+            "internship"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "international_exchange",
+            "transfer_major",
+            "competition_innovation"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_02",
+            "international_exchange_22e690b9_04",
+            "internship_4812c8b7_05",
+            "transfer_major_fe892a11_04",
+            "competition_innovation_6b5956e0_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h027",
+          "query": "进实验室之前的安全考试要达到多少分，还得签什么？",
+          "relevant_doc_ids": [
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "lab_safety",
+            "freshman_guide",
+            "internship"
+          ],
+          "chunk_ids": [
+            "lab_safety_b1e66c37_01",
+            "freshman_guide_fd5b9cca_04",
+            "lab_safety_b1e66c37_02",
+            "internship_4812c8b7_04",
+            "internship_4812c8b7_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h028",
+          "query": "请假结束之后最迟什么时候销假，不办会怎样？",
+          "relevant_doc_ids": [
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "leave_attendance",
+            "discipline",
+            "grade_review",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "leave_attendance_0f4b13a0_04",
+            "discipline_674b853c_04",
+            "leave_attendance_0f4b13a0_01",
+            "grade_review_4d8c12b8_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h029",
+          "query": "借的书被别人预约了还能续借吗，超期罚款封顶多少？",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "classroom_booking"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_02",
+            "classroom_booking_8f2645ea_03",
+            "classroom_booking_8f2645ea_05",
+            "library_rules_546db370_04",
+            "library_rules_546db370_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h030",
+          "query": "双学位没修完但学分已满足辅修，能换成辅修证书吗？",
+          "relevant_doc_ids": [
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "graduation_requirements",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_04",
+            "minor_dual_degree_3c4d7e5f_05",
+            "graduation_requirements_ab41c3f7_03",
+            "thesis_defense_797100ac_04",
+            "graduation_requirements_ab41c3f7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h031",
+          "query": "转了专业那一年，奖学金按原专业还是新专业评？",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_01",
+            "transfer_major_fe892a11_04",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h032",
+          "query": "周末校区班车隔多久一班，没带实体卡还能坐吗？",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_01",
+            "shuttle_bus_c03998f5_02",
+            "shuttle_bus_c03998f5_03",
+            "library_rules_546db370_01",
+            "library_rules_546db370_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h033",
+          "query": "给老师提交评教后还能改吗，老师能看到是谁填的吗？",
+          "relevant_doc_ids": [
+            "teaching_evaluation"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_04",
+            "teaching_evaluation_6a9b94ec_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "teaching_evaluation_6a9b94ec_05",
+            "thesis_defense_797100ac_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h034",
+          "query": "第一次论文答辩没过，还有多久可以修改后申请第二次？",
+          "relevant_doc_ids": [
+            "thesis_defense"
+          ],
+          "retrieved_doc_ids": [
+            "thesis_defense",
+            "grade_review",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "thesis_defense_797100ac_04",
+            "grade_review_4d8c12b8_02",
+            "thesis_defense_797100ac_01",
+            "transfer_major_fe892a11_02",
+            "thesis_defense_797100ac_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h035",
+          "query": "转专业第一志愿没考过，同批次能否参加第二志愿考核？",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_01",
+            "thesis_defense_797100ac_04",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h036",
+          "query": "学费缓缴最多能缓多久，退费审核后多久回原账户？",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "course_drop",
+            "discipline",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_04",
+            "course_drop_f222d9fb_05",
+            "discipline_674b853c_04",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h037",
+          "query": "课冲突想免听，免听后还要考试吗，中期退课又会不会影响绩点？",
+          "relevant_doc_ids": [
+            "course_drop",
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "leave_attendance",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h038",
+          "query": "想申请双学位但怕学分影响主修，双学位要多少学分，本科毕业还要满足什么？",
+          "relevant_doc_ids": [
+            "graduation_requirements",
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_02",
+            "minor_dual_degree_3c4d7e5f_04",
+            "credit_gpa_43db151a_01",
+            "minor_dual_degree_3c4d7e5f_05",
+            "minor_dual_degree_3c4d7e5f_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h039",
+          "query": "去交换学校的课程怎么提前做学分认定，密封英文成绩单在哪开？",
+          "relevant_doc_ids": [
+            "certificate_archive",
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "contact_directory",
+            "transfer_major",
+            "certificate_archive",
+            "internship"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "contact_directory_873a35dc_06",
+            "transfer_major_fe892a11_04",
+            "certificate_archive_41e4b808_01",
+            "internship_4812c8b7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h040",
+          "query": "毕业退宿要交回哪些东西，校园卡里剩下的钱可以退吗？",
+          "relevant_doc_ids": [
+            "campus_card",
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "dorm_application",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "dorm_application_dcfd4ed2_03",
+            "tuition_payment_8fc7ab7f_04",
+            "campus_card_eeda4d98_02",
+            "tuition_payment_8fc7ab7f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h041",
+          "query": "参赛获奖能认多少创新学分，这些学分能抵哪类毕业学分？",
+          "relevant_doc_ids": [
+            "competition_innovation",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "scholarship",
+            "graduation_requirements",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_04",
+            "competition_innovation_6b5956e0_01",
+            "scholarship_aae4db18_03",
+            "graduation_requirements_ab41c3f7_02",
+            "credit_gpa_43db151a_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h042",
+          "query": "校外打开教务系统前怎么连 VPN，借多媒体教室又要提前几天申请？",
+          "relevant_doc_ids": [
+            "campus_network",
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "course_selection",
+            "teaching_evaluation",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_03",
+            "course_selection_8f228615_02",
+            "campus_network_92654d2e_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h043",
+          "query": "想加入学生组织，要满足什么绩点要求，留校察看期间能不能当干部？",
+          "relevant_doc_ids": [
+            "club_activities",
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "discipline",
+            "internship",
+            "certificate_archive",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_05",
+            "discipline_674b853c_05",
+            "internship_4812c8b7_01",
+            "certificate_archive_41e4b808_00",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h044",
+          "query": "因病休学后复学要什么康复材料，没跟上培养方案的课程怎么补修？",
+          "relevant_doc_ids": [
+            "academic_status",
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "academic_status",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_02",
+            "academic_status_ef5c7705_02",
+            "academic_status_ef5c7705_01",
+            "exam_makeup_9839bad3_03",
+            "course_retake_0948b628_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h045",
+          "query": "逾期没申请缓考按什么处理，之后还能参加普通补考吗？",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_01",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h046",
+          "query": "想申请生源地贷款缴住宿费，最高能贷多少，到账后会自动扣欠费吗？",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "financial_aid"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "financial_aid_2a543031_03",
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_02",
+            "financial_aid_2a543031_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h047",
+          "query": "假期准备自主实习，要先交哪些材料，进实验室做项目又要过什么准入考试？",
+          "relevant_doc_ids": [
+            "internship",
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "lab_safety",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_01",
+            "lab_safety_b1e66c37_01",
+            "thesis_defense_797100ac_01",
+            "internship_4812c8b7_02",
+            "internship_4812c8b7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h048",
+          "query": "课程复核认为加分算错了该怎么申诉，如果是处分决定不服又向谁申诉？",
+          "relevant_doc_ids": [
+            "discipline",
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "discipline",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_04",
+            "grade_review_4d8c12b8_05",
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    },
+    "legacy": {
+      "n": 48,
+      "precision_at_1": 0.9375,
+      "recall_at_3": 0.9791666666666666,
+      "hit_at_3": 1.0,
+      "mrr": 0.96875,
+      "cases": [
+        {
+          "id": "h001",
+          "query": "按照示例校历，春季运动会和转专业申请通常安排在哪个月？",
+          "relevant_doc_ids": [
+            "academic_calendar"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_05",
+            "academic_calendar_fe07672d_02",
+            "academic_calendar_fe07672d_03",
+            "transfer_major_fe892a11_02",
+            "academic_calendar_fe07672d_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h002",
+          "query": "退伍以后还能保留两年学籍吗，保留期间需要注册缴学费吗？",
+          "relevant_doc_ids": [
+            "academic_status"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "course_retake",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_04",
+            "academic_status_ef5c7705_01",
+            "course_retake_0948b628_03",
+            "tuition_payment_8fc7ab7f_05",
+            "academic_status_ef5c7705_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h003",
+          "query": "卡补好后原来的余额多久能过去，现场制卡大概要等多久？",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "tuition_payment",
+            "academic_status"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "tuition_payment_8fc7ab7f_02",
+            "campus_card_eeda4d98_00",
+            "campus_card_eeda4d98_05",
+            "academic_status_ef5c7705_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h004",
+          "query": "快递放在驿站一个多星期没拿会怎样，驿站晚上几点关？",
+          "relevant_doc_ids": [
+            "campus_life"
+          ],
+          "retrieved_doc_ids": [
+            "campus_life",
+            "shuttle_bus",
+            "dorm_repair",
+            "leave_attendance",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "campus_life_b03f8aa8_04",
+            "shuttle_bus_c03998f5_04",
+            "dorm_repair_e2b98dba_05",
+            "leave_attendance_0f4b13a0_04",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h005",
+          "query": "宿舍网流量超额后是断网还是降速，下个月会恢复吗？",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "dorm_application",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_02",
+            "dorm_application_dcfd4ed2_04",
+            "campus_network_92654d2e_04",
+            "dorm_repair_e2b98dba_05",
+            "campus_network_92654d2e_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h006",
+          "query": "留学要密封的成绩单，能申请吗，每份需要多少钱？",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "international_exchange",
+            "scholarship",
+            "faq"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "international_exchange_22e690b9_02",
+            "scholarship_aae4db18_01",
+            "international_exchange_22e690b9_05",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h007",
+          "query": "社团借教室三次爽约，会被停用多久？",
+          "relevant_doc_ids": [
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "classroom_booking",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_04",
+            "classroom_booking_8f2645ea_03",
+            "club_activities_42294969_03",
+            "library_rules_546db370_02",
+            "classroom_booking_8f2645ea_05"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h008",
+          "query": "协会准备办两百多人参加的活动，除了团委备案还要走什么审批？",
+          "relevant_doc_ids": [
+            "club_activities"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "classroom_booking"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_03",
+            "club_activities_42294969_06",
+            "classroom_booking_8f2645ea_02",
+            "club_activities_42294969_02",
+            "classroom_booking_8f2645ea_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h009",
+          "query": "同一项目拿了不同级别奖能重复领钱吗，创新学分最多认多少？",
+          "relevant_doc_ids": [
+            "competition_innovation"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "course_selection",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_01",
+            "competition_innovation_6b5956e0_04",
+            "course_selection_8f228615_03",
+            "scholarship_aae4db18_01",
+            "competition_innovation_6b5956e0_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h010",
+          "query": "学生服务大厅中午关门吗，下午最晚几点能办业务？",
+          "relevant_doc_ids": [
+            "contact_directory"
+          ],
+          "retrieved_doc_ids": [
+            "contact_directory",
+            "course_selection",
+            "campus_card",
+            "transfer_major",
+            "library_rules"
+          ],
+          "chunk_ids": [
+            "contact_directory_873a35dc_05",
+            "course_selection_8f228615_05",
+            "campus_card_eeda4d98_06",
+            "transfer_major_fe892a11_02",
+            "library_rules_546db370_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h011",
+          "query": "我生病修不了课，特殊退课要哪种医院的证明，受两门上限限制吗？",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "leave_attendance",
+            "academic_status",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "course_drop_f222d9fb_01",
+            "leave_attendance_0f4b13a0_01",
+            "academic_status_ef5c7705_01",
+            "freshman_guide_fd5b9cca_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h012",
+          "query": "已经考过更高层次的课想免修，原成绩至少多少，哪周递申请？",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "grade_review",
+            "academic_status",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_03",
+            "course_retake_0948b628_01",
+            "grade_review_4d8c12b8_02",
+            "academic_status_ef5c7705_02",
+            "leave_attendance_0f4b13a0_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h013",
+          "query": "我还没通过先修课，能直接抢后续课程吗？",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "course_selection",
+            "leave_attendance",
+            "transfer_major",
+            "dorm_repair",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "course_selection_8f228615_03",
+            "leave_attendance_0f4b13a0_03",
+            "transfer_major_fe892a11_05",
+            "dorm_repair_e2b98dba_06",
+            "course_retake_0948b628_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h014",
+          "query": "这学期挂了六学分会被预警吗，绩点低到多少也会触发？",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "discipline",
+            "teaching_evaluation",
+            "exam_rules",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_04",
+            "discipline_674b853c_02",
+            "teaching_evaluation_6a9b94ec_05",
+            "exam_rules_14167b7e_03",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h015",
+          "query": "收到处分后申诉时处分会暂停执行吗？",
+          "relevant_doc_ids": [
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "discipline",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "discipline_674b853c_04",
+            "discipline_674b853c_05",
+            "discipline_674b853c_01",
+            "exam_rules_14167b7e_05",
+            "exam_rules_14167b7e_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h016",
+          "query": "我想中途退宿，以后还给我保留原床位吗？",
+          "relevant_doc_ids": [
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "course_drop",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_03",
+            "dorm_application_dcfd4ed2_02",
+            "course_drop_f222d9fb_04",
+            "dorm_repair_e2b98dba_00",
+            "course_drop_f222d9fb_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h017",
+          "query": "半夜水管爆了该怎么报修，紧急水电故障多久响应和修完？",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "campus_network",
+            "lab_safety"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_02",
+            "dorm_repair_e2b98dba_06",
+            "dorm_repair_e2b98dba_01",
+            "campus_network_92654d2e_04",
+            "lab_safety_b1e66c37_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h018",
+          "query": "补考跟批准的缓考撞在一起，应该先参加哪一个？",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_makeup",
+            "exam_rules",
+            "faq"
+          ],
+          "chunk_ids": [
+            "exam_makeup_9839bad3_04",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "faq_1021b2da_02",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h019",
+          "query": "考试刚开始二十分钟我能提前交卷离开吗？",
+          "relevant_doc_ids": [
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "freshman_guide",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_01",
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_04",
+            "freshman_guide_fd5b9cca_07",
+            "international_exchange_22e690b9_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h020",
+          "query": "除了教务系统，能在云海大学小程序里看到课表吗？",
+          "relevant_doc_ids": [
+            "faq"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "club_activities",
+            "teaching_evaluation",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_01",
+            "club_activities_42294969_01",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_06",
+            "contact_directory_873a35dc_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h021",
+          "query": "想做校内勤工助学，一个月最多可以排多少小时？",
+          "relevant_doc_ids": [
+            "financial_aid"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "club_activities",
+            "minor_dual_degree",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_04",
+            "club_activities_42294969_04",
+            "minor_dual_degree_3c4d7e5f_04",
+            "leave_attendance_0f4b13a0_01",
+            "financial_aid_2a543031_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h022",
+          "query": "新生身体原因不能参加军训，要怎么申请免训或缓训？",
+          "relevant_doc_ids": [
+            "freshman_guide"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "course_retake",
+            "academic_status",
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_05",
+            "course_retake_0948b628_03",
+            "academic_status_ef5c7705_01",
+            "exam_makeup_9839bad3_02",
+            "exam_rules_14167b7e_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h023",
+          "query": "觉得主观题给分太严，能通过成绩复核要求重新阅卷吗？",
+          "relevant_doc_ids": [
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "faq",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_01",
+            "grade_review_4d8c12b8_05",
+            "grade_review_4d8c12b8_02",
+            "faq_1021b2da_02",
+            "course_retake_0948b628_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h024",
+          "query": "已经满足毕业要求，但论文只有及格不到七十分，能拿学位吗？",
+          "relevant_doc_ids": [
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "thesis_defense",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "graduation_requirements_ab41c3f7_03",
+            "thesis_defense_797100ac_05",
+            "graduation_requirements_ab41c3f7_01",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h025",
+          "query": "交换期间的课没提前审批，回来还能认学分吗？",
+          "relevant_doc_ids": [
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "transfer_major",
+            "course_retake",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_04",
+            "course_retake_0948b628_02",
+            "transfer_major_fe892a11_02",
+            "exam_rules_14167b7e_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h026",
+          "query": "自己找单位实习没有事前审批，交了实习报告还能认学分吗？",
+          "relevant_doc_ids": [
+            "internship"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "international_exchange",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_02",
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_04",
+            "internship_4812c8b7_03",
+            "internship_4812c8b7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h027",
+          "query": "进实验室之前的安全考试要达到多少分，还得签什么？",
+          "relevant_doc_ids": [
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "lab_safety",
+            "graduation_requirements",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "lab_safety_b1e66c37_01",
+            "graduation_requirements_ab41c3f7_02",
+            "lab_safety_b1e66c37_02",
+            "leave_attendance_0f4b13a0_02",
+            "lab_safety_b1e66c37_00"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h028",
+          "query": "请假结束之后最迟什么时候销假，不办会怎样？",
+          "relevant_doc_ids": [
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "leave_attendance",
+            "grade_review",
+            "faq",
+            "discipline"
+          ],
+          "chunk_ids": [
+            "leave_attendance_0f4b13a0_04",
+            "leave_attendance_0f4b13a0_01",
+            "grade_review_4d8c12b8_02",
+            "faq_1021b2da_03",
+            "discipline_674b853c_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h029",
+          "query": "借的书被别人预约了还能续借吗，超期罚款封顶多少？",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "classroom_booking"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_02",
+            "library_rules_546db370_03",
+            "library_rules_546db370_04",
+            "classroom_booking_8f2645ea_03",
+            "classroom_booking_8f2645ea_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h030",
+          "query": "双学位没修完但学分已满足辅修，能换成辅修证书吗？",
+          "relevant_doc_ids": [
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_04",
+            "graduation_requirements_ab41c3f7_03",
+            "minor_dual_degree_3c4d7e5f_05",
+            "minor_dual_degree_3c4d7e5f_03",
+            "minor_dual_degree_3c4d7e5f_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h031",
+          "query": "转了专业那一年，奖学金按原专业还是新专业评？",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_03",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h032",
+          "query": "周末校区班车隔多久一班，没带实体卡还能坐吗？",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_01",
+            "library_rules_546db370_01",
+            "shuttle_bus_c03998f5_02",
+            "minor_dual_degree_3c4d7e5f_05",
+            "shuttle_bus_c03998f5_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h033",
+          "query": "给老师提交评教后还能改吗，老师能看到是谁填的吗？",
+          "relevant_doc_ids": [
+            "teaching_evaluation"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "dorm_repair"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_04",
+            "teaching_evaluation_6a9b94ec_02",
+            "teaching_evaluation_6a9b94ec_05",
+            "teaching_evaluation_6a9b94ec_01",
+            "dorm_repair_e2b98dba_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h034",
+          "query": "第一次论文答辩没过，还有多久可以修改后申请第二次？",
+          "relevant_doc_ids": [
+            "thesis_defense"
+          ],
+          "retrieved_doc_ids": [
+            "thesis_defense",
+            "grade_review",
+            "transfer_major",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "thesis_defense_797100ac_04",
+            "grade_review_4d8c12b8_02",
+            "thesis_defense_797100ac_01",
+            "transfer_major_fe892a11_02",
+            "exam_makeup_9839bad3_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h035",
+          "query": "转专业第一志愿没考过，同批次能否参加第二志愿考核？",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "scholarship",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "transfer_major_fe892a11_01",
+            "transfer_major_fe892a11_03",
+            "scholarship_aae4db18_04",
+            "thesis_defense_797100ac_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h036",
+          "query": "学费缓缴最多能缓多久，退费审核后多久回原账户？",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "transfer_major",
+            "course_drop",
+            "discipline"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_04",
+            "tuition_payment_8fc7ab7f_03",
+            "transfer_major_fe892a11_02",
+            "course_drop_f222d9fb_05",
+            "discipline_674b853c_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h037",
+          "query": "课冲突想免听，免听后还要考试吗，中期退课又会不会影响绩点？",
+          "relevant_doc_ids": [
+            "course_drop",
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "course_retake",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "course_drop_f222d9fb_01",
+            "course_drop_f222d9fb_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h038",
+          "query": "想申请双学位但怕学分影响主修，双学位要多少学分，本科毕业还要满足什么？",
+          "relevant_doc_ids": [
+            "graduation_requirements",
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_02",
+            "minor_dual_degree_3c4d7e5f_04",
+            "minor_dual_degree_3c4d7e5f_01",
+            "graduation_requirements_ab41c3f7_02",
+            "minor_dual_degree_3c4d7e5f_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h039",
+          "query": "去交换学校的课程怎么提前做学分认定，密封英文成绩单在哪开？",
+          "relevant_doc_ids": [
+            "certificate_archive",
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "certificate_archive",
+            "transfer_major",
+            "internship",
+            "minor_dual_degree"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "certificate_archive_41e4b808_01",
+            "transfer_major_fe892a11_04",
+            "internship_4812c8b7_05",
+            "minor_dual_degree_3c4d7e5f_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h040",
+          "query": "毕业退宿要交回哪些东西，校园卡里剩下的钱可以退吗？",
+          "relevant_doc_ids": [
+            "campus_card",
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "campus_card",
+            "tuition_payment",
+            "faq",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_03",
+            "campus_card_eeda4d98_05",
+            "tuition_payment_8fc7ab7f_04",
+            "faq_1021b2da_05",
+            "course_drop_f222d9fb_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h041",
+          "query": "参赛获奖能认多少创新学分，这些学分能抵哪类毕业学分？",
+          "relevant_doc_ids": [
+            "competition_innovation",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "graduation_requirements",
+            "scholarship",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_04",
+            "competition_innovation_6b5956e0_01",
+            "graduation_requirements_ab41c3f7_02",
+            "scholarship_aae4db18_03",
+            "credit_gpa_43db151a_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h042",
+          "query": "校外打开教务系统前怎么连 VPN，借多媒体教室又要提前几天申请？",
+          "relevant_doc_ids": [
+            "campus_network",
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "course_selection",
+            "club_activities",
+            "teaching_evaluation",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_03",
+            "course_selection_8f228615_02",
+            "club_activities_42294969_03",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h043",
+          "query": "想加入学生组织，要满足什么绩点要求，留校察看期间能不能当干部？",
+          "relevant_doc_ids": [
+            "club_activities",
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "discipline",
+            "club_activities",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "discipline_674b853c_05",
+            "graduation_requirements_ab41c3f7_01",
+            "club_activities_42294969_05",
+            "course_retake_0948b628_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h044",
+          "query": "因病休学后复学要什么康复材料，没跟上培养方案的课程怎么补修？",
+          "relevant_doc_ids": [
+            "academic_status",
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "academic_status",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_02",
+            "academic_status_ef5c7705_02",
+            "academic_status_ef5c7705_01",
+            "course_retake_0948b628_03",
+            "faq_1021b2da_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h045",
+          "query": "逾期没申请缓考按什么处理，之后还能参加普通补考吗？",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "faq"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "exam_makeup_9839bad3_04",
+            "exam_makeup_9839bad3_01",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h046",
+          "query": "想申请生源地贷款缴住宿费，最高能贷多少，到账后会自动扣欠费吗？",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "financial_aid",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "financial_aid_2a543031_03",
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_02",
+            "freshman_guide_fd5b9cca_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h047",
+          "query": "假期准备自主实习，要先交哪些材料，进实验室做项目又要过什么准入考试？",
+          "relevant_doc_ids": [
+            "internship",
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "lab_safety",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_02",
+            "lab_safety_b1e66c37_01",
+            "internship_4812c8b7_05",
+            "internship_4812c8b7_01",
+            "freshman_guide_fd5b9cca_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h048",
+          "query": "课程复核认为加分算错了该怎么申诉，如果是处分决定不服又向谁申诉？",
+          "relevant_doc_ids": [
+            "discipline",
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "discipline",
+            "credit_gpa",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_04",
+            "discipline_674b853c_04",
+            "grade_review_4d8c12b8_05",
+            "credit_gpa_43db151a_03",
+            "exam_rules_14167b7e_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    },
+    "optimized": {
+      "n": 48,
+      "precision_at_1": 0.9166666666666666,
+      "recall_at_3": 0.9479166666666666,
+      "hit_at_3": 0.9791666666666666,
+      "mrr": 0.9479166666666666,
+      "cases": [
+        {
+          "id": "h001",
+          "query": "按照示例校历，春季运动会和转专业申请通常安排在哪个月？",
+          "relevant_doc_ids": [
+            "academic_calendar"
+          ],
+          "retrieved_doc_ids": [
+            "academic_calendar",
+            "transfer_major",
+            "internship",
+            "course_selection"
+          ],
+          "chunk_ids": [
+            "academic_calendar_fe07672d_02",
+            "transfer_major_fe892a11_02",
+            "internship_4812c8b7_01",
+            "course_selection_8f228615_01",
+            "academic_calendar_fe07672d_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h002",
+          "query": "退伍以后还能保留两年学籍吗，保留期间需要注册缴学费吗？",
+          "relevant_doc_ids": [
+            "academic_status"
+          ],
+          "retrieved_doc_ids": [
+            "academic_status",
+            "course_retake",
+            "tuition_payment",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "academic_status_ef5c7705_04",
+            "course_retake_0948b628_03",
+            "tuition_payment_8fc7ab7f_03",
+            "freshman_guide_fd5b9cca_02",
+            "academic_status_ef5c7705_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h003",
+          "query": "卡补好后原来的余额多久能过去，现场制卡大概要等多久？",
+          "relevant_doc_ids": [
+            "campus_card"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "leave_attendance",
+            "tuition_payment",
+            "classroom_booking",
+            "graduation_requirements"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_04",
+            "leave_attendance_0f4b13a0_04",
+            "tuition_payment_8fc7ab7f_02",
+            "classroom_booking_8f2645ea_03",
+            "graduation_requirements_ab41c3f7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h004",
+          "query": "快递放在驿站一个多星期没拿会怎样，驿站晚上几点关？",
+          "relevant_doc_ids": [
+            "campus_life"
+          ],
+          "retrieved_doc_ids": [
+            "campus_life",
+            "leave_attendance",
+            "dorm_repair",
+            "classroom_booking",
+            "discipline"
+          ],
+          "chunk_ids": [
+            "campus_life_b03f8aa8_04",
+            "leave_attendance_0f4b13a0_04",
+            "dorm_repair_e2b98dba_05",
+            "classroom_booking_8f2645ea_03",
+            "discipline_674b853c_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h005",
+          "query": "宿舍网流量超额后是断网还是降速，下个月会恢复吗？",
+          "relevant_doc_ids": [
+            "campus_network"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "dorm_repair",
+            "dorm_application",
+            "grade_review",
+            "faq"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_02",
+            "dorm_repair_e2b98dba_05",
+            "dorm_application_dcfd4ed2_04",
+            "grade_review_4d8c12b8_04",
+            "faq_1021b2da_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h006",
+          "query": "留学要密封的成绩单，能申请吗，每份需要多少钱？",
+          "relevant_doc_ids": [
+            "certificate_archive"
+          ],
+          "retrieved_doc_ids": [
+            "certificate_archive",
+            "international_exchange",
+            "scholarship",
+            "grade_review",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "certificate_archive_41e4b808_01",
+            "international_exchange_22e690b9_02",
+            "scholarship_aae4db18_01",
+            "grade_review_4d8c12b8_02",
+            "credit_gpa_43db151a_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h007",
+          "query": "社团借教室三次爽约，会被停用多久？",
+          "relevant_doc_ids": [
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "classroom_booking",
+            "library_rules",
+            "transfer_major",
+            "club_activities",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "classroom_booking_8f2645ea_05",
+            "library_rules_546db370_04",
+            "transfer_major_fe892a11_02",
+            "club_activities_42294969_03",
+            "leave_attendance_0f4b13a0_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h008",
+          "query": "协会准备办两百多人参加的活动，除了团委备案还要走什么审批？",
+          "relevant_doc_ids": [
+            "club_activities"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "classroom_booking",
+            "academic_status",
+            "freshman_guide",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_03",
+            "classroom_booking_8f2645ea_02",
+            "academic_status_ef5c7705_05",
+            "freshman_guide_fd5b9cca_02",
+            "course_retake_0948b628_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h009",
+          "query": "同一项目拿了不同级别奖能重复领钱吗，创新学分最多认多少？",
+          "relevant_doc_ids": [
+            "competition_innovation"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "scholarship",
+            "transfer_major",
+            "course_retake",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_01",
+            "scholarship_aae4db18_01",
+            "transfer_major_fe892a11_04",
+            "course_retake_0948b628_01",
+            "international_exchange_22e690b9_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h010",
+          "query": "学生服务大厅中午关门吗，下午最晚几点能办业务？",
+          "relevant_doc_ids": [
+            "contact_directory"
+          ],
+          "retrieved_doc_ids": [
+            "contact_directory",
+            "course_selection",
+            "transfer_major",
+            "teaching_evaluation",
+            "campus_card"
+          ],
+          "chunk_ids": [
+            "contact_directory_873a35dc_05",
+            "course_selection_8f228615_05",
+            "transfer_major_fe892a11_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "campus_card_eeda4d98_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h011",
+          "query": "我生病修不了课，特殊退课要哪种医院的证明，受两门上限限制吗？",
+          "relevant_doc_ids": [
+            "course_drop"
+          ],
+          "retrieved_doc_ids": [
+            "course_drop",
+            "grade_review",
+            "course_retake",
+            "academic_status",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "course_drop_f222d9fb_04",
+            "grade_review_4d8c12b8_02",
+            "course_retake_0948b628_04",
+            "academic_status_ef5c7705_01",
+            "contact_directory_873a35dc_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h012",
+          "query": "已经考过更高层次的课想免修，原成绩至少多少，哪周递申请？",
+          "relevant_doc_ids": [
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "course_retake",
+            "leave_attendance",
+            "teaching_evaluation",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_02",
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "teaching_evaluation_6a9b94ec_01",
+            "academic_calendar_fe07672d_03"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h013",
+          "query": "我还没通过先修课，能直接抢后续课程吗？",
+          "relevant_doc_ids": [
+            "course_selection"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "course_retake",
+            "leave_attendance",
+            "grade_review",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_01",
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "grade_review_4d8c12b8_02",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "hit_at_3": 0.0,
+          "mrr": 0.0
+        },
+        {
+          "id": "h014",
+          "query": "这学期挂了六学分会被预警吗，绩点低到多少也会触发？",
+          "relevant_doc_ids": [
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "credit_gpa",
+            "grade_review",
+            "exam_rules",
+            "discipline",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "credit_gpa_43db151a_04",
+            "grade_review_4d8c12b8_02",
+            "exam_rules_14167b7e_03",
+            "discipline_674b853c_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h015",
+          "query": "收到处分后申诉时处分会暂停执行吗？",
+          "relevant_doc_ids": [
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "discipline",
+            "exam_rules",
+            "grade_review",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_04",
+            "transfer_major_fe892a11_02",
+            "discipline_674b853c_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h016",
+          "query": "我想中途退宿，以后还给我保留原床位吗？",
+          "relevant_doc_ids": [
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_application",
+            "course_drop",
+            "dorm_repair",
+            "tuition_payment"
+          ],
+          "chunk_ids": [
+            "dorm_application_dcfd4ed2_03",
+            "course_drop_f222d9fb_04",
+            "dorm_repair_e2b98dba_00",
+            "tuition_payment_8fc7ab7f_04",
+            "dorm_application_dcfd4ed2_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h017",
+          "query": "半夜水管爆了该怎么报修，紧急水电故障多久响应和修完？",
+          "relevant_doc_ids": [
+            "dorm_repair"
+          ],
+          "retrieved_doc_ids": [
+            "dorm_repair",
+            "campus_network",
+            "lab_safety"
+          ],
+          "chunk_ids": [
+            "dorm_repair_e2b98dba_02",
+            "campus_network_92654d2e_04",
+            "lab_safety_b1e66c37_04",
+            "dorm_repair_e2b98dba_05",
+            "dorm_repair_e2b98dba_06"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h018",
+          "query": "补考跟批准的缓考撞在一起，应该先参加哪一个？",
+          "relevant_doc_ids": [
+            "exam_makeup"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "course_retake",
+            "faq",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "course_retake_0948b628_04",
+            "faq_1021b2da_02",
+            "transfer_major_fe892a11_02"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h019",
+          "query": "考试刚开始二十分钟我能提前交卷离开吗？",
+          "relevant_doc_ids": [
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "grade_review",
+            "teaching_evaluation",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_01",
+            "exam_makeup_9839bad3_02",
+            "grade_review_4d8c12b8_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "leave_attendance_0f4b13a0_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h020",
+          "query": "除了教务系统，能在云海大学小程序里看到课表吗？",
+          "relevant_doc_ids": [
+            "faq"
+          ],
+          "retrieved_doc_ids": [
+            "faq",
+            "contact_directory",
+            "teaching_evaluation",
+            "course_selection",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "faq_1021b2da_01",
+            "contact_directory_873a35dc_06",
+            "teaching_evaluation_6a9b94ec_01",
+            "course_selection_8f228615_05",
+            "club_activities_42294969_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h021",
+          "query": "想做校内勤工助学，一个月最多可以排多少小时？",
+          "relevant_doc_ids": [
+            "financial_aid"
+          ],
+          "retrieved_doc_ids": [
+            "financial_aid",
+            "club_activities",
+            "leave_attendance",
+            "internship",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "financial_aid_2a543031_04",
+            "club_activities_42294969_04",
+            "leave_attendance_0f4b13a0_01",
+            "internship_4812c8b7_01",
+            "scholarship_aae4db18_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h022",
+          "query": "新生身体原因不能参加军训，要怎么申请免训或缓训？",
+          "relevant_doc_ids": [
+            "freshman_guide"
+          ],
+          "retrieved_doc_ids": [
+            "freshman_guide",
+            "course_retake",
+            "exam_makeup",
+            "academic_status",
+            "leave_attendance"
+          ],
+          "chunk_ids": [
+            "freshman_guide_fd5b9cca_05",
+            "course_retake_0948b628_03",
+            "exam_makeup_9839bad3_02",
+            "academic_status_ef5c7705_01",
+            "leave_attendance_0f4b13a0_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h023",
+          "query": "觉得主观题给分太严，能通过成绩复核要求重新阅卷吗？",
+          "relevant_doc_ids": [
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "exam_rules",
+            "thesis_defense",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_01",
+            "exam_rules_14167b7e_05",
+            "thesis_defense_797100ac_04",
+            "course_retake_0948b628_01",
+            "grade_review_4d8c12b8_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h024",
+          "query": "已经满足毕业要求，但论文只有及格不到七十分，能拿学位吗？",
+          "relevant_doc_ids": [
+            "graduation_requirements"
+          ],
+          "retrieved_doc_ids": [
+            "graduation_requirements",
+            "thesis_defense",
+            "scholarship",
+            "course_retake"
+          ],
+          "chunk_ids": [
+            "graduation_requirements_ab41c3f7_02",
+            "thesis_defense_797100ac_04",
+            "scholarship_aae4db18_03",
+            "course_retake_0948b628_05",
+            "thesis_defense_797100ac_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h025",
+          "query": "交换期间的课没提前审批，回来还能认学分吗？",
+          "relevant_doc_ids": [
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "transfer_major",
+            "course_retake",
+            "grade_review",
+            "academic_status"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_04",
+            "course_retake_0948b628_02",
+            "grade_review_4d8c12b8_02",
+            "academic_status_ef5c7705_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h026",
+          "query": "自己找单位实习没有事前审批，交了实习报告还能认学分吗？",
+          "relevant_doc_ids": [
+            "internship"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "international_exchange",
+            "transfer_major",
+            "competition_innovation",
+            "thesis_defense"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_02",
+            "international_exchange_22e690b9_04",
+            "transfer_major_fe892a11_04",
+            "competition_innovation_6b5956e0_04",
+            "thesis_defense_797100ac_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h027",
+          "query": "进实验室之前的安全考试要达到多少分，还得签什么？",
+          "relevant_doc_ids": [
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "lab_safety",
+            "freshman_guide",
+            "internship",
+            "graduation_requirements",
+            "credit_gpa"
+          ],
+          "chunk_ids": [
+            "lab_safety_b1e66c37_01",
+            "freshman_guide_fd5b9cca_04",
+            "internship_4812c8b7_04",
+            "graduation_requirements_ab41c3f7_02",
+            "credit_gpa_43db151a_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h028",
+          "query": "请假结束之后最迟什么时候销假，不办会怎样？",
+          "relevant_doc_ids": [
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "leave_attendance",
+            "discipline",
+            "grade_review",
+            "transfer_major",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "leave_attendance_0f4b13a0_04",
+            "discipline_674b853c_04",
+            "grade_review_4d8c12b8_02",
+            "transfer_major_fe892a11_02",
+            "exam_rules_14167b7e_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h029",
+          "query": "借的书被别人预约了还能续借吗，超期罚款封顶多少？",
+          "relevant_doc_ids": [
+            "library_rules"
+          ],
+          "retrieved_doc_ids": [
+            "library_rules",
+            "classroom_booking",
+            "transfer_major",
+            "leave_attendance",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "library_rules_546db370_02",
+            "classroom_booking_8f2645ea_03",
+            "transfer_major_fe892a11_02",
+            "leave_attendance_0f4b13a0_05",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h030",
+          "query": "双学位没修完但学分已满足辅修，能换成辅修证书吗？",
+          "relevant_doc_ids": [
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "graduation_requirements",
+            "thesis_defense",
+            "course_retake",
+            "exam_makeup"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_04",
+            "graduation_requirements_ab41c3f7_03",
+            "thesis_defense_797100ac_04",
+            "course_retake_0948b628_02",
+            "exam_makeup_9839bad3_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h031",
+          "query": "转了专业那一年，奖学金按原专业还是新专业评？",
+          "relevant_doc_ids": [
+            "scholarship"
+          ],
+          "retrieved_doc_ids": [
+            "scholarship",
+            "transfer_major",
+            "competition_innovation"
+          ],
+          "chunk_ids": [
+            "scholarship_aae4db18_04",
+            "transfer_major_fe892a11_05",
+            "competition_innovation_6b5956e0_01",
+            "scholarship_aae4db18_01",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h032",
+          "query": "周末校区班车隔多久一班，没带实体卡还能坐吗？",
+          "relevant_doc_ids": [
+            "shuttle_bus"
+          ],
+          "retrieved_doc_ids": [
+            "shuttle_bus",
+            "library_rules",
+            "transfer_major",
+            "teaching_evaluation",
+            "contact_directory"
+          ],
+          "chunk_ids": [
+            "shuttle_bus_c03998f5_01",
+            "library_rules_546db370_01",
+            "transfer_major_fe892a11_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h033",
+          "query": "给老师提交评教后还能改吗，老师能看到是谁填的吗？",
+          "relevant_doc_ids": [
+            "teaching_evaluation"
+          ],
+          "retrieved_doc_ids": [
+            "teaching_evaluation",
+            "thesis_defense",
+            "course_retake",
+            "grade_review",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "teaching_evaluation_6a9b94ec_04",
+            "thesis_defense_797100ac_01",
+            "course_retake_0948b628_05",
+            "grade_review_4d8c12b8_01",
+            "academic_calendar_fe07672d_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h034",
+          "query": "第一次论文答辩没过，还有多久可以修改后申请第二次？",
+          "relevant_doc_ids": [
+            "thesis_defense"
+          ],
+          "retrieved_doc_ids": [
+            "thesis_defense",
+            "grade_review",
+            "transfer_major",
+            "discipline",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "thesis_defense_797100ac_04",
+            "grade_review_4d8c12b8_02",
+            "transfer_major_fe892a11_02",
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h035",
+          "query": "转专业第一志愿没考过，同批次能否参加第二志愿考核？",
+          "relevant_doc_ids": [
+            "transfer_major"
+          ],
+          "retrieved_doc_ids": [
+            "transfer_major",
+            "thesis_defense",
+            "course_retake",
+            "scholarship",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "transfer_major_fe892a11_05",
+            "thesis_defense_797100ac_04",
+            "course_retake_0948b628_02",
+            "scholarship_aae4db18_04",
+            "grade_review_4d8c12b8_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h036",
+          "query": "学费缓缴最多能缓多久，退费审核后多久回原账户？",
+          "relevant_doc_ids": [
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "course_drop",
+            "discipline",
+            "transfer_major",
+            "academic_calendar"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_03",
+            "course_drop_f222d9fb_05",
+            "discipline_674b853c_04",
+            "transfer_major_fe892a11_02",
+            "academic_calendar_fe07672d_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h037",
+          "query": "课冲突想免听，免听后还要考试吗，中期退课又会不会影响绩点？",
+          "relevant_doc_ids": [
+            "course_drop",
+            "leave_attendance"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "leave_attendance",
+            "course_drop",
+            "grade_review"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_04",
+            "leave_attendance_0f4b13a0_03",
+            "course_drop_f222d9fb_04",
+            "grade_review_4d8c12b8_02",
+            "course_drop_f222d9fb_01"
+          ],
+          "precision_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.5
+        },
+        {
+          "id": "h038",
+          "query": "想申请双学位但怕学分影响主修，双学位要多少学分，本科毕业还要满足什么？",
+          "relevant_doc_ids": [
+            "graduation_requirements",
+            "minor_dual_degree"
+          ],
+          "retrieved_doc_ids": [
+            "minor_dual_degree",
+            "credit_gpa",
+            "graduation_requirements",
+            "international_exchange"
+          ],
+          "chunk_ids": [
+            "minor_dual_degree_3c4d7e5f_02",
+            "credit_gpa_43db151a_01",
+            "graduation_requirements_ab41c3f7_02",
+            "international_exchange_22e690b9_04",
+            "minor_dual_degree_3c4d7e5f_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h039",
+          "query": "去交换学校的课程怎么提前做学分认定，密封英文成绩单在哪开？",
+          "relevant_doc_ids": [
+            "certificate_archive",
+            "international_exchange"
+          ],
+          "retrieved_doc_ids": [
+            "international_exchange",
+            "contact_directory",
+            "transfer_major",
+            "certificate_archive",
+            "internship"
+          ],
+          "chunk_ids": [
+            "international_exchange_22e690b9_04",
+            "contact_directory_873a35dc_06",
+            "transfer_major_fe892a11_04",
+            "certificate_archive_41e4b808_01",
+            "internship_4812c8b7_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h040",
+          "query": "毕业退宿要交回哪些东西，校园卡里剩下的钱可以退吗？",
+          "relevant_doc_ids": [
+            "campus_card",
+            "dorm_application"
+          ],
+          "retrieved_doc_ids": [
+            "campus_card",
+            "dorm_application",
+            "tuition_payment",
+            "faq",
+            "course_drop"
+          ],
+          "chunk_ids": [
+            "campus_card_eeda4d98_05",
+            "dorm_application_dcfd4ed2_03",
+            "tuition_payment_8fc7ab7f_04",
+            "faq_1021b2da_05",
+            "course_drop_f222d9fb_05"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h041",
+          "query": "参赛获奖能认多少创新学分，这些学分能抵哪类毕业学分？",
+          "relevant_doc_ids": [
+            "competition_innovation",
+            "credit_gpa"
+          ],
+          "retrieved_doc_ids": [
+            "competition_innovation",
+            "scholarship",
+            "graduation_requirements",
+            "credit_gpa",
+            "transfer_major"
+          ],
+          "chunk_ids": [
+            "competition_innovation_6b5956e0_04",
+            "scholarship_aae4db18_03",
+            "graduation_requirements_ab41c3f7_02",
+            "credit_gpa_43db151a_01",
+            "transfer_major_fe892a11_04"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h042",
+          "query": "校外打开教务系统前怎么连 VPN，借多媒体教室又要提前几天申请？",
+          "relevant_doc_ids": [
+            "campus_network",
+            "classroom_booking"
+          ],
+          "retrieved_doc_ids": [
+            "campus_network",
+            "course_selection",
+            "teaching_evaluation",
+            "contact_directory",
+            "club_activities"
+          ],
+          "chunk_ids": [
+            "campus_network_92654d2e_03",
+            "course_selection_8f228615_02",
+            "teaching_evaluation_6a9b94ec_01",
+            "contact_directory_873a35dc_06",
+            "club_activities_42294969_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h043",
+          "query": "想加入学生组织，要满足什么绩点要求，留校察看期间能不能当干部？",
+          "relevant_doc_ids": [
+            "club_activities",
+            "discipline"
+          ],
+          "retrieved_doc_ids": [
+            "club_activities",
+            "discipline",
+            "internship",
+            "certificate_archive",
+            "scholarship"
+          ],
+          "chunk_ids": [
+            "club_activities_42294969_05",
+            "discipline_674b853c_05",
+            "internship_4812c8b7_01",
+            "certificate_archive_41e4b808_00",
+            "scholarship_aae4db18_03"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h044",
+          "query": "因病休学后复学要什么康复材料，没跟上培养方案的课程怎么补修？",
+          "relevant_doc_ids": [
+            "academic_status",
+            "course_retake"
+          ],
+          "retrieved_doc_ids": [
+            "course_retake",
+            "academic_status",
+            "exam_makeup",
+            "faq"
+          ],
+          "chunk_ids": [
+            "course_retake_0948b628_02",
+            "academic_status_ef5c7705_02",
+            "exam_makeup_9839bad3_03",
+            "faq_1021b2da_03",
+            "academic_status_ef5c7705_01"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h045",
+          "query": "逾期没申请缓考按什么处理，之后还能参加普通补考吗？",
+          "relevant_doc_ids": [
+            "exam_makeup",
+            "exam_rules"
+          ],
+          "retrieved_doc_ids": [
+            "exam_rules",
+            "exam_makeup",
+            "grade_review",
+            "thesis_defense",
+            "faq"
+          ],
+          "chunk_ids": [
+            "exam_rules_14167b7e_04",
+            "exam_makeup_9839bad3_02",
+            "grade_review_4d8c12b8_02",
+            "thesis_defense_797100ac_04",
+            "faq_1021b2da_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h046",
+          "query": "想申请生源地贷款缴住宿费，最高能贷多少，到账后会自动扣欠费吗？",
+          "relevant_doc_ids": [
+            "financial_aid",
+            "tuition_payment"
+          ],
+          "retrieved_doc_ids": [
+            "tuition_payment",
+            "financial_aid",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "tuition_payment_8fc7ab7f_05",
+            "financial_aid_2a543031_03",
+            "freshman_guide_fd5b9cca_06",
+            "tuition_payment_8fc7ab7f_03",
+            "tuition_payment_8fc7ab7f_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h047",
+          "query": "假期准备自主实习，要先交哪些材料，进实验室做项目又要过什么准入考试？",
+          "relevant_doc_ids": [
+            "internship",
+            "lab_safety"
+          ],
+          "retrieved_doc_ids": [
+            "internship",
+            "lab_safety",
+            "thesis_defense",
+            "freshman_guide"
+          ],
+          "chunk_ids": [
+            "internship_4812c8b7_01",
+            "lab_safety_b1e66c37_01",
+            "thesis_defense_797100ac_01",
+            "freshman_guide_fd5b9cca_04",
+            "internship_4812c8b7_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        },
+        {
+          "id": "h048",
+          "query": "课程复核认为加分算错了该怎么申诉，如果是处分决定不服又向谁申诉？",
+          "relevant_doc_ids": [
+            "discipline",
+            "grade_review"
+          ],
+          "retrieved_doc_ids": [
+            "grade_review",
+            "discipline",
+            "exam_rules"
+          ],
+          "chunk_ids": [
+            "grade_review_4d8c12b8_04",
+            "discipline_674b853c_04",
+            "exam_rules_14167b7e_05",
+            "grade_review_4d8c12b8_05",
+            "grade_review_4d8c12b8_02"
+          ],
+          "precision_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+# 02 · 快速开始
+
+> 目标：本机 5 分钟内 `POST /api/v1/chat` 成功。默认 **SQLite + 内存向量**，不强制 Docker。
+
+## 本章目录
+
+1. [环境与安装](#环境与安装)
+2. [启动时发生了什么](#启动时发生了什么)
+3. [探活与第一问](#探活与第一问)
+4. [演示申请单与 HITL](#演示申请单与-hitl)
+5. [测试](#测试)
+6. [Web 前端](#web-前端)
+
+## 环境与安装
+
+- Python **3.11+**（当前实测版本与结果见 [验证记录](validation.md)）
+- 可选 `DEEPSEEK_API_KEY`（没有则进入离线演示模式，显示检索原文或可核对的业务状态）
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+# 本地 bge-base 召回 + Cross-Encoder 精排：pip install -e ".[rerank]"
+# Unstructured 解析 PDF/Office/HTML/图片：pip install -e ".[docs]"
+# 系统包：poppler、tesseract（含 chi_sim）、Office 还需 libreoffice
+# 仅在显式启用本地模型时下载和加载权重（国内可设 HF_ENDPOINT）
+cp .env.example .env
+```
+
+`.env` 最小集：
+
+```bash
+APP_ENV=development
+DATABASE_URL=sqlite+aiosqlite:///./data/local/app.db
+DEEPSEEK_API_KEY=sk-...   # 可选，演示质量依赖它
+```
+
+不要提交 `.env`。
+
+```bash
+uvicorn app.asgi:app --reload --port 8002
+python -m app.cli
+```
+
+入口：`app/asgi.py` → `create_app()`。CLI 连已启动的 API 做终端一问一答（`/y` 确认 HITL，`/quit` 退出），不重复加载模型。
+
+## 启动时发生了什么
+
+### 要点
+
+`lifespan` 调用 `build_container`：建表、ingest `knowledge/`、编译 Graph。校园工具使用进程内模拟数据，无需执行 seed；新建申请不持久化到数据库。
+
+### 代码摘要
+
+```python
+# app/main.py
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    container = await build_container(get_settings())  # ingest + 编译图
+    app.state.container = container
+    try:
+        yield
+    finally:
+        await container.aclose()
+```
+
+`.env.example` 默认关闭本地模型，适合无密钥、无模型下载的启动验证。启用本地向量或精排前，需要安装相应额外依赖并配置模型。
+
+## 探活与第一问
+
+```bash
+curl -s localhost:8002/api/v1/health
+curl -s localhost:8002/api/v1/ready
+curl -s localhost:8002/api/v1/chat \
+  -H 'content-type: application/json' \
+  -d '{"message":"休学了这学期奖学金还能评吗","user_id":"u_demo"}'
+```
+
+- `/health`：进程活着  
+- `/ready`：数据库硬依赖；Redis/Qdrant/LLM 只报告  
+
+期望：`trace_id`、`strategy`（多为 `multi` 或 `single`）、回答提到奖学金/休学。
+
+## 演示数据与 HITL
+
+演示数据在 `app/tools/campus_tools.py` 的内存演示库里（用户 `u_demo` ↔ 学号 `20230001`）。报修单没有预置单号：先创建一条报修拿到 `RP-` 单号，再对它发起撤销——写操作会先返回 `pending_action`，确认后才执行：
+
+```bash
+curl -s localhost:8002/api/v1/chat \
+  -H 'content-type: application/json' \
+  -d '{"message":"宿舍空调不制冷，帮我报修","user_id":"u_demo"}'
+# 从回答里记下 RP- 单号，再发起撤销：
+curl -s localhost:8002/api/v1/chat \
+  -H 'content-type: application/json' \
+  -d '{"message":"撤销报修单 RP-1001","user_id":"u_demo"}'
+# 把上次响应的 session_id 和 pending_action.action_id 一起填回：
+curl -s localhost:8002/api/v1/chat \
+  -H 'content-type: application/json' \
+  -d '{"message":"确认取消","user_id":"u_demo","session_id":"sess_...","confirm_action_id":"act_..."}'
+```
+
+机制见 [05 · HITL](05-agents-and-tools.md#hitl-与幂等)。
+
+## 测试
+
+```bash
+pytest -q
+python -m eval.runner --task retrieval
+```
+
+`tests/conftest.py` 会清空 `DEEPSEEK_API_KEY`，避免误打真实接口。
+
+## Web 前端
+
+保持 API 在 8002 端口运行，另开终端：
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+打开 `http://127.0.0.1:5173`。Vite 会将 `/api` 代理到 8002 端口；生产构建由 `npm run build` 生成，FastAPI 检测到 `frontend/dist` 后会在 `/` 提供页面。前端实现和本地会话存储限制见 [`frontend/README.md`](../frontend/README.md)。
+
+下一步：[11 · 部署](11-deployment.md)、[06 · API](06-api-reference.md)。
+
+---
+
+上一章 [01](01-overview.md) · 下一章 [03 · 架构](03-architecture.md)

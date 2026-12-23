@@ -1,0 +1,65 @@
+{"id": "r001", "query": "选课预选阶段是什么时候", "relevant_doc_ids": ["course_selection"], "gold_answer_contains": ["预选", "学期"]}
+{"id": "r002", "query": "退课截止到第几周", "relevant_doc_ids": ["course_drop"], "gold_answer_contains": ["截止", "周"]}
+{"id": "r003", "query": "重修怎么收费", "relevant_doc_ids": ["course_retake"], "gold_answer_contains": ["重修", "收费"]}
+{"id": "r004", "query": "国家奖学金什么时候评", "relevant_doc_ids": ["scholarship"], "gold_answer_contains": ["国家奖学金"]}
+{"id": "r005", "query": "助学金和奖学金能同时拿吗", "relevant_doc_ids": ["scholarship", "financial_aid"], "gold_answer_contains": ["同时"]}
+{"id": "r006", "query": "学费怎么交", "relevant_doc_ids": ["tuition_payment"], "gold_answer_contains": ["学费"]}
+{"id": "r007", "query": "助学贷款怎么申请", "relevant_doc_ids": ["financial_aid", "tuition_payment"], "gold_answer_contains": ["贷款"]}
+{"id": "r008", "query": "宿舍空调坏了怎么报修", "relevant_doc_ids": ["dorm_repair"], "gold_answer_contains": ["报修", "空调"]}
+{"id": "r009", "query": "校园卡丢了怎么挂失", "relevant_doc_ids": ["campus_card"], "gold_answer_contains": ["挂失"]}
+{"id": "r010", "query": "校园网密码忘了怎么办", "relevant_doc_ids": ["campus_network"], "gold_answer_contains": ["密码"]}
+{"id": "r011", "query": "图书馆几点开门", "relevant_doc_ids": ["library_rules"], "gold_answer_contains": ["开门"]}
+{"id": "r012", "query": "末班车几点", "relevant_doc_ids": ["shuttle_bus"], "gold_answer_contains": ["末班"]}
+{"id": "r013", "query": "在读证明怎么开", "relevant_doc_ids": ["certificate_archive"], "gold_answer_contains": ["在读证明"]}
+{"id": "r014", "query": "转专业要考什么", "relevant_doc_ids": ["transfer_major"], "gold_answer_contains": ["转专业", "考试"]}
+{"id": "r015", "query": "GPA 怎么算", "relevant_doc_ids": ["credit_gpa"], "gold_answer_contains": ["GPA"]}
+{"id": "r016", "query": "什么时候能抢课啊", "relevant_doc_ids": ["course_selection"], "gold_answer_contains": ["预选", "学期"]}
+{"id": "r017", "query": "上完课觉得太水想退掉", "relevant_doc_ids": ["course_drop"], "gold_answer_contains": ["退课"]}
+{"id": "r018", "query": "之前挂了能不能再上一次", "relevant_doc_ids": ["course_retake"], "gold_answer_contains": ["重修"]}
+{"id": "r019", "query": "学校给不给钱啊", "relevant_doc_ids": ["financial_aid", "scholarship"], "gold_answer_contains": ["助学金"]}
+{"id": "r020", "query": "没钱交学费怎么办", "relevant_doc_ids": ["financial_aid", "tuition_payment"], "gold_answer_contains": ["贷款"]}
+{"id": "r021", "query": "宿舍热死了找哪儿", "relevant_doc_ids": ["dorm_repair"], "gold_answer_contains": ["报修"]}
+{"id": "r022", "query": "校园卡找不到了怎么办", "relevant_doc_ids": ["campus_card"], "gold_answer_contains": ["挂失"]}
+{"id": "r023", "query": "网连不上找谁", "relevant_doc_ids": ["campus_network"], "gold_answer_contains": ["校园网"]}
+{"id": "r024", "query": "想去图书馆看书什么时候开门", "relevant_doc_ids": ["library_rules"], "gold_answer_contains": ["开门"]}
+{"id": "r025", "query": "校门口那大巴车几点最后一趟", "relevant_doc_ids": ["shuttle_bus"], "gold_answer_contains": ["末班"]}
+{"id": "r026", "query": "要开证明去哪儿弄", "relevant_doc_ids": ["certificate_archive"], "gold_answer_contains": ["在读证明"]}
+{"id": "r027", "query": "想换专业得考啥", "relevant_doc_ids": ["transfer_major"], "gold_answer_contains": ["转专业"]}
+{"id": "r028", "query": "绩点到底是咋算的啊", "relevant_doc_ids": ["credit_gpa"], "gold_answer_contains": ["GPA"]}
+{"id": "r029", "query": "课选多了能不能退", "relevant_doc_ids": ["course_drop"], "gold_answer_contains": ["退课"]}
+{"id": "r030", "query": "挂科会不会影响毕业啊", "relevant_doc_ids": ["graduation_requirements", "credit_gpa"], "gold_answer_contains": ["毕业", "学分"]}
+{"id": "r031", "query": "GPA 怎么算 影响保研吗", "relevant_doc_ids": ["credit_gpa", "academic_status"], "gold_answer_contains": ["绩点", "保研"]}
+{"id": "r032", "query": "挂科还有学分吗 能毕业吗", "relevant_doc_ids": ["credit_gpa", "graduation_requirements"], "gold_answer_contains": ["挂科", "毕业"]}
+{"id": "r033", "query": "转专业怎么申请 有几次机会", "relevant_doc_ids": ["transfer_major"], "gold_answer_contains": ["转专业"]}
+{"id": "r034", "query": "奖学金什么时候评 助学金能同时拿吗", "relevant_doc_ids": ["scholarship", "financial_aid"], "gold_answer_contains": ["奖学金"]}
+{"id": "r035", "query": "宿舍空调坏了 找谁修", "relevant_doc_ids": ["dorm_repair"], "gold_answer_contains": ["报修"]}
+{"id": "r036", "query": "退课截止到第几周 会不会记 W", "relevant_doc_ids": ["course_drop"], "gold_answer_contains": ["退课"]}
+{"id": "r037", "query": "补考怎么申请 缓考需要什么证明", "relevant_doc_ids": ["exam_makeup"], "gold_answer_contains": ["补考", "缓考"]}
+{"id": "r038", "query": "图书馆能占座吗 几点开门", "relevant_doc_ids": ["library_rules"], "gold_answer_contains": ["图书馆"]}
+{"id": "r039", "query": "校车从哪坐 末班车几点", "relevant_doc_ids": ["shuttle_bus"], "gold_answer_contains": ["校车"]}
+{"id": "r040", "query": "在读证明怎么开 成绩单去哪拿", "relevant_doc_ids": ["certificate_archive"], "gold_answer_contains": ["在读证明", "成绩单"]}
+{"id": "r041", "query": "选课预选阶段是什么时候", "relevant_doc_ids": ["course_selection"], "gold_answer_contains": ["预选"]}
+{"id": "r042", "query": "退课会不会记 W", "relevant_doc_ids": ["course_drop"], "gold_answer_contains": ["W"]}
+{"id": "r043", "query": "重修怎么收费", "relevant_doc_ids": ["course_retake"], "gold_answer_contains": ["重修"]}
+{"id": "r044", "query": "补考怎么申请", "relevant_doc_ids": ["exam_makeup"], "gold_answer_contains": ["补考"]}
+{"id": "r045", "query": "GPA 怎么算", "relevant_doc_ids": ["credit_gpa"], "gold_answer_contains": ["GPA"]}
+{"id": "r046", "query": "国家奖学金什么时候评", "relevant_doc_ids": ["scholarship"], "gold_answer_contains": ["奖学金"]}
+{"id": "r047", "query": "宿舍空调坏了怎么报修", "relevant_doc_ids": ["dorm_repair"], "gold_answer_contains": ["报修"]}
+{"id": "r048", "query": "在读证明怎么开", "relevant_doc_ids": ["certificate_archive"], "gold_answer_contains": ["在读证明"]}
+{"id": "r049", "query": "校园卡丢了怎么挂失", "relevant_doc_ids": ["campus_card"], "gold_answer_contains": ["挂失"]}
+{"id": "r050", "query": "转专业要考什么", "relevant_doc_ids": ["transfer_major"], "gold_answer_contains": ["转专业"]}
+{"id": "r051", "query": "退课影响 GPA 吗 挂科还有学分吗", "relevant_doc_ids": ["course_drop", "credit_gpa"], "gold_answer_contains": ["绩点"]}
+{"id": "r052", "query": "转专业之后绩点怎么算 影响保研吗", "relevant_doc_ids": ["transfer_major", "credit_gpa", "academic_status"], "gold_answer_contains": ["绩点", "保研"]}
+{"id": "r053", "query": "GPA 不够能毕业吗 挂科还有学分吗", "relevant_doc_ids": ["credit_gpa", "graduation_requirements"], "gold_answer_contains": ["毕业", "学分"]}
+{"id": "r054", "query": "助学金和奖学金能同时拿吗 学费怎么交", "relevant_doc_ids": ["financial_aid", "scholarship", "tuition_payment"], "gold_answer_contains": ["助学金"]}
+{"id": "r055", "query": "宿舍空调坏了怎么报修 换宿舍要什么理由", "relevant_doc_ids": ["dorm_repair", "dorm_application"], "gold_answer_contains": ["报修"]}
+{"id": "r056", "query": "补考怎么申请 考试能带计算器吗", "relevant_doc_ids": ["exam_makeup", "exam_rules"], "gold_answer_contains": ["补考"]}
+{"id": "r057", "query": "绩点怎么算 重修怎么收费", "relevant_doc_ids": ["credit_gpa", "course_retake"], "gold_answer_contains": ["绩点", "重修"]}
+{"id": "r058", "query": "校园卡丢了怎么挂失 校园网密码忘了怎么办", "relevant_doc_ids": ["campus_card", "campus_network"], "gold_answer_contains": ["挂失"]}
+{"id": "r059", "query": "图书馆几点开门 校车末班车几点", "relevant_doc_ids": ["library_rules", "shuttle_bus"], "gold_answer_contains": ["开门"]}
+{"id": "r060", "query": "GPA 怎么算 学分不够能毕业吗 挂科影响保研吗", "relevant_doc_ids": ["credit_gpa", "graduation_requirements", "academic_status"], "gold_answer_contains": ["GPA"]}
+{"id": "r061", "query": "退课记不记 W 影响 GPA 吗 挂科还有学分吗", "relevant_doc_ids": ["course_drop", "credit_gpa"], "gold_answer_contains": ["W", "绩点", "挂科"]}
+{"id": "r062", "query": "GPA 不够能毕业吗 影响保研吗 挂科怎么算", "relevant_doc_ids": ["credit_gpa", "graduation_requirements", "academic_status"], "gold_answer_contains": ["GPA", "毕业", "保研"]}
+{"id": "r063", "query": "国家奖学金什么时候评 助学金能同时拿吗 学费怎么交", "relevant_doc_ids": ["scholarship", "financial_aid", "tuition_payment"], "gold_answer_contains": ["奖学金", "助学金"]}
+{"id": "r064", "query": "GPA咋算啊?", "relevant_doc_ids": ["credit_gpa"], "gold_answer_contains": ["GPA"]}
+{"id": "r065", "query": "退课会W吗 gpa怎么算 挂科学分?", "relevant_doc_ids": ["course_drop", "credit_gpa"], "gold_answer_contains": ["W", "GPA"]}

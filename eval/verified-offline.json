@@ -1,0 +1,174 @@
+{
+  "generated_at": "2026-12-13T07:44:37.430681+00:00",
+  "intent_rules": {
+    "backend": "rules",
+    "prompt_version": "intent_rules_v1",
+    "n": 100,
+    "accuracy": 0.38,
+    "per_label": {
+      "greeting": 0.4,
+      "chitchat": 0.0,
+      "faq_policy": 1.0,
+      "student_record": 0.0,
+      "transactional": 0.0,
+      "campus_affairs": 0.0,
+      "course_inquiry": 0.0,
+      "recommendation": 0.8,
+      "complaint": 0.6,
+      "human_handoff": 0.4,
+      "out_of_scope": 0.3
+    }
+  },
+  "intent_overlay": {
+    "backend": "overlay",
+    "prompt_version": "intent_overlay_v1",
+    "n": 100,
+    "uncovered": 21,
+    "accuracy": 0.66,
+    "per_label": {
+      "greeting": 1.0,
+      "chitchat": 1.0,
+      "faq_policy": 0.8333,
+      "student_record": 0.3,
+      "transactional": 0.625,
+      "campus_affairs": 0.4,
+      "course_inquiry": 0.0,
+      "recommendation": 1.0,
+      "complaint": 0.8,
+      "human_handoff": 0.8,
+      "out_of_scope": 0.8
+    }
+  },
+  "retrieval": {
+    "n": 65,
+    "dense_backend": "hash-vector",
+    "local_embedding_configured": false,
+    "cross_encoder_configured": false,
+    "cross_encoder_available": false,
+    "cross_encoder_model": "BAAI/bge-reranker-base",
+    "note": "Cross-Encoder not loaded; hybrid+cross-encoder skipped. pip install -e \".[rerank]\". Lexical fallback is CI-only, not a Cross-Encoder.",
+    "systems": [
+      {
+        "backend": "bm25",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.3077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.6154,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.3077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.7077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.5223,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "hash-vector",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.1692,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.1487,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.1692,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.2,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.1951,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "bm25+hash-vector+rrf",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.2462,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.5103,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.2462,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.6462,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.4269,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "hybrid+lexical-fallback",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.3077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.6718,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.3077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.7846,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.5454,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    ]
+  },
+  "resume_bullets": [
+    "BM25 Precision@1 30.8%，Recall@3 61.5%，MRR 0.52",
+    "hash-vector Precision@1 16.9%，Recall@3 14.9%",
+    "bm25+hash-vector+rrf Precision@1 24.6%，Recall@3 51.0%"
+  ]
+}

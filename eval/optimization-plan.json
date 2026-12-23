@@ -1,0 +1,372 @@
+{
+  "dev_sha256": "1348cdff39fc8d3ae0a321bed7a82614ca99711eee8894392d2ddef7f7a9f802",
+  "holdout_sha256": "6464fbc00b98a59180fa97f3b04863442cc941166803dde72e4c1ed01d768d26",
+  "selection_objective": "0.4*P@1 + 0.4*R@3 + 0.2*MRR; ties prefer smaller CE contribution, then lower lexical weight",
+  "grid": [
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.25,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.25,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.5,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.5,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.75,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.75,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.9,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 0.9,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 1.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.0,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.25,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.25,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.5,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.5,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.75,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.75,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.9,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 0.9,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 1.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.05,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.25,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.25,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.5,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.5,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.75,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.75,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.9,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 0.9,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 1.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.15,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.25,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.25,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.5,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.5,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.75,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.75,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.9,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 0.9,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 1.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.3,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.5,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.5,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.75,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.75,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.9,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 0.9,
+      "distinct_documents": true,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 1.0,
+      "distinct_documents": false,
+      "candidate_k": 8
+    },
+    {
+      "lexical_weight": 0.5,
+      "prior_weight": 1.0,
+      "distinct_documents": true,
+      "candidate_k": 8
+    }
+  ],
+  "candidate_k": 8,
+  "context_k": 5,
+  "holdout_provenance": "48 author-constructed questions, no real traffic or independent annotator; frozen before tuning",
+  "gold_review": "Each holdout label includes a literal evidence anchor; no model results used to alter labels",
+  "frozen_at": "2026-12-13T11:11:57.432260+00:00"
+}

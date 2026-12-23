@@ -1,0 +1,18 @@
+{
+  "precision_at_1": {
+    "method": "paired percentile bootstrap, 10000 resamples, seed 20261213",
+    "delta": 0.125,
+    "ci95": [
+      0.0,
+      0.25
+    ]
+  },
+  "recall_at_3": {
+    "method": "paired percentile bootstrap, 10000 resamples, seed 20261213",
+    "delta": 0.08333333333333333,
+    "ci95": [
+      0.020833333333333332,
+      0.15625
+    ]
+  }
+}

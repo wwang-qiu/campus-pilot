@@ -1,0 +1,18 @@
+{
+  "config": {
+    "lexical_weight": 0.0,
+    "prior_weight": 1.0,
+    "distinct_documents": true,
+    "candidate_k": 8
+  },
+  "objective": 0.8429239766081872,
+  "n": 57,
+  "precision_at_1": 0.8245614035087719,
+  "recall_at_3": 0.8362573099415205,
+  "hit_at_3": 0.9473684210526315,
+  "mrr": 0.8929824561403509,
+  "dev_sha256": "1348cdff39fc8d3ae0a321bed7a82614ca99711eee8894392d2ddef7f7a9f802",
+  "holdout_sha256": "6464fbc00b98a59180fa97f3b04863442cc941166803dde72e4c1ed01d768d26",
+  "selected_at": "2026-12-13T11:16:22.785140+00:00",
+  "holdout_used_for_selection": false
+}

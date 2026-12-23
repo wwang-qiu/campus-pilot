@@ -1,0 +1,8 @@
+{
+  "created_at": "2026-12-13T11:28:11.026516+00:00",
+  "reason": "Gold-only judging rejected valid supplemental retrieved policies (h008/h014); truthful insufficient-evidence refusal must be separated from completeness.",
+  "scope": "Rejudge ALL 124 saved answers once with full gold reference AND actual supplied evidence; no answer regeneration, label changes or retrieval tuning.",
+  "source_sha256": "61768f7f831f6a26d7c9083484d9f4f44369765460c6dac0e933df6f75e46c74",
+  "answers_evidence_sha256": "bd7d1dbfa4115ad4ba6d9d6039a4ad38a459bbfb5f48d4b7f99e7b91fe438d68",
+  "limitation": "Post-hoc scoring amendment; same-model automatic judge, not independent human review."
+}

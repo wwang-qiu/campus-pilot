@@ -1,0 +1,8 @@
+{
+  "name": "student_record_query",
+  "description": "单据与学籍记录查询：按学号或单号查状态",
+  "triggers": ["查一下", "查我的", "办理进度", "什么状态"],
+  "intent": "student_record",
+  "steps": ["解析学号或单号", "调用查询工具", "返回状态明细"],
+  "tools": ["get_student_profile", "get_grades", "get_repair_ticket", "get_certificate_request"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "course_recommend",
+  "description": "课程推荐：按兴趣与先修要求推荐选课",
+  "triggers": ["推荐课程", "选什么课", "有什么课推荐"],
+  "intent": "recommendation",
+  "steps": ["收集兴趣与先修", "调用推荐工具", "补充政策说明"],
+  "tools": ["recommend_courses", "search_courses", "search_knowledge", "get_schedule"]
+}
