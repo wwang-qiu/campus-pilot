@@ -19,6 +19,6 @@ _BLOCKED_TOPICS = (
 def assert_in_scope(query: str, intent: IntentLabel | None = None) -> None:
     lowered = query.lower()
     if any(topic in lowered for topic in _BLOCKED_TOPICS):
-        raise GuardrailError("query is out of customer-service scope", ErrorCode.QUERY_OUT_OF_SCOPE)
+        raise GuardrailError("query is outside the campus-service scope", ErrorCode.QUERY_OUT_OF_SCOPE)
     if intent == IntentLabel.OUT_OF_SCOPE:
         raise GuardrailError("intent classified as out of scope", ErrorCode.QUERY_OUT_OF_SCOPE)
