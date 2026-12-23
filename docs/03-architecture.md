@@ -50,7 +50,7 @@ API 不写业务；Graph 只编排；SQL 在 Repository；模型在 Provider。�
 
 ### 为什么
 
-换协议（HTTP → 内部 RPC）只动 `app/api/`。换模型只动 `providers/`。换检索实现不改节点名。这是面试时「为什么不是一个 `chat()` 函数」的标准答案。
+换协议（HTTP → 内部 RPC）只动 `app/api/`。换模型只动 `providers/`。换检索实现不改节点名，各层可以分别演进和验证。
 
 ## 启动与请求生命周期
 

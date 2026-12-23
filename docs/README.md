@@ -10,7 +10,7 @@
 
 | 块 | 作用 |
 |---|---|
-| **要点** | 先给结论，面试可直接复述 |
+| **要点** | 先给结论，再说明代码行为 |
 | **代码摘要** | 仓库里的真实片段（带文件路径），不是伪代码 |
 | **为什么** | 取舍：为什么这样、不那样会怎样 |
 
@@ -29,7 +29,7 @@
 | 环境变量 | [07](07-configuration.md) | `app/config/settings.py` |
 | 超时重试 / 指标 | [08](08-reliability.md) | `app/core/retry.py`、`app/observability/` |
 | 注入 / 越权 / 密钥 | [09](09-security.md) | `app/guardrails/`、`app/tools/permissions.py` |
-| 简历数字 | [10](10-evaluation.md) | `eval/runner.py` |
+| 评测指标与口径 | [10](10-evaluation.md) | `eval/runner.py` |
 | 完整测评报告 | [14](14-evaluation-report.md) | `eval/MEASURED.md`、`eval/dataset/` |
 | Docker | [11](11-deployment.md) | `docker-compose.yml` |
 
@@ -50,7 +50,6 @@
 14. [测评报告](14-evaluation-report.md)（数据集、消融、口径陷阱）
 15. [解析、切块、向量化与检索](15-ingest-and-retrieval.md)
 
-本仓库保留实现手册、评测报告和部署说明；个人面试问答与教程材料不包含在发布内容中。
 
 ## 仓库地图
 

@@ -1,4 +1,4 @@
-> 验证状态（2026-12-13）：本文中的历史模型准确率、幻觉率、提升幅度和延迟尚未在当前版本复现，不能直接用于简历。当前结论以 [验证记录](validation.md) 为准。
+> 验证状态：本文中的部分历史模型指标尚未在当前版本复现，不应当作当前结果。当前结论以 [验证记录](validation.md) 为准。
 
 # 01 · 产品与问题定义
 
@@ -40,7 +40,7 @@ class RetrievalStrategy(str, Enum):
 
 ### 为什么
 
-把「要不要检索、检索几跳、要不要调工具」收成一个枚举，才能：单独测路由、在 SSE 里暴露 `strategy`、在 Prometheus 上按策略打点。如果写在一个大 `if query:` 里，面试时讲不清失败路径。
+把「要不要检索、检索几跳、要不要调工具」收成一个枚举，才能单独测路由、在 SSE 里暴露 `strategy`、在 Prometheus 上按策略打点，也便于定位各条失败路径。
 
 ## 用户可见行为
 
@@ -56,7 +56,7 @@ class RetrievalStrategy(str, Enum):
 - 业务失败和系统失败分开：`error_code` + HTTP；「证据不足」是 200 文案，不是 503。
 - 外部调用有超时；429/5xx 可重试，401/403 不重试。
 - RRF、路由、压缩、权限可单测（`tests/unit/`）。
-- 简历数字必须来自 `python -m eval.runner`，见 [10](10-evaluation.md)。
+- 报告指标必须对应实际运行的 `python -m eval.runner` 结果，见 [10](10-evaluation.md)。
 
 ## 非目标
 

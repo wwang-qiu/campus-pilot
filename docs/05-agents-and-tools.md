@@ -1,4 +1,4 @@
-> 验证状态（2026-12-13）：本文中的历史模型准确率、幻觉率、提升幅度和延迟尚未在当前版本复现，不能直接用于简历。当前结论以 [验证记录](validation.md) 为准。
+> 验证状态：本文中的部分历史模型指标尚未在当前版本复现，不应当作当前结果。当前结论以 [验证记录](validation.md) 为准。
 
 # 05 · 智能体、工具与 HITL
 
@@ -58,7 +58,7 @@ def _maybe_overlay(self, query, parsed):
 
 ### 为什么
 
-中文服务台里「人工审核一下撤销申请」会被模型标成 `transactional`，金标是 `human_handoff`。覆盖层是稳定短语规则，不是按 `i070` 写死。面试要主动说：准确率含覆盖层。
+中文服务台里「人工审核一下撤销申请」会被模型标成 `transactional`，金标是 `human_handoff`。覆盖层是稳定短语规则，不是按 `i070` 写死；报告中的准确率包含覆盖层。
 
 ## Skill 按需加载
 
@@ -126,7 +126,7 @@ async def create_plan(self, query, intent_label, summary):
     return _knowledge_fallback(query, self._registry)
 ```
 
-这是简历里的 **分解层 Fallback**。
+这是执行层的 **Fallback**。
 
 ## 执行器与 Fallback
 
@@ -224,7 +224,7 @@ if tool.risk in WRITE_RISKS and not state.get("confirm_action_id"):
 
 ### 为什么
 
-LLM 超时重试如果没有幂等，会对同一申请重复执行撤销。HITL 把「模型想退」和「用户同意退」拆开，面试必问。
+LLM 超时重试如果没有幂等，会对同一申请重复执行撤销。HITL 将模型提出操作与用户确认操作分开处理。
 
 ## 忠实度自纠错
 

@@ -6,7 +6,7 @@
 
 1. [限制（对照代码）](#限制对照代码)
 2. [已补上](#已补上不要再写成缺口)
-3. [不计划堆料](#不计划用简历堆料补的)
+3. [不计划引入的组件](#不计划引入的组件)
 4. [下一阶段](#建议的下一阶段)
 
 ## 限制（对照代码）
@@ -38,7 +38,7 @@
 | Unstructured 多格式 ingest | `app/retrieval/unstructured_parser.py`（testing / 缺 extra 降级 Markdown） |
 | 切块后清洗与精确去重 | `app/retrieval/cleaning.py` |
 
-## 不计划用「简历堆料」补的
+## 不计划引入的组件
 
 - Kafka / Celery：没有出站异步作业
 - Elasticsearch：政策规模内存 BM25 够

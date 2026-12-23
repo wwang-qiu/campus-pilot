@@ -31,7 +31,7 @@
 | legacy | 93.8% | 97.9% | 100.0% | 0.9688 |
 | optimized | 91.7% | 94.8% | 97.9% | 0.9479 |
 
-legacy 为原等权 RRF top-8 后纯 CE top-5，是当前保留的默认排序；optimized 是开发集选定但未通过发布门禁的候选。不同方案均在同一冻结集合上对比。简历中的箭头只比较同一 48 条问题上的 BM25 与原混合精排方案。
+legacy 为原等权 RRF top-8 后纯 CE top-5，是当前保留的默认排序；optimized 是开发集选定但未通过发布门禁的候选。不同方案均在同一冻结集合上对比；BM25 与原混合精排方案的比较只适用于这 48 条问题。
 所有配置都限制召回候选深度与最终上下文数量；输出按文档级去重计算指标。
 逐题预测与环境：[optimization-holdout.json](../eval/optimization-holdout.json)。
 实际候选与 CE 分数：[optimization-holdout-matrix.json](../eval/optimization-holdout-matrix.json)。
@@ -66,9 +66,9 @@ Self-RAG 一行使用开发集候选，只对应 12 条多政策问题，不能�
 这是政策问答模块对比，测试中的多政策标签直接决定是否进入 Self-RAG，不代表完整意图路由的端到端效果。
 [修订协议](../eval/judge-protocol-amendment.json)、[初次评分](../eval/optimization-generation.json)、[统一重评](../eval/optimization-generation-grounded.json)均保留。
 
-## 简历表述
+## 结果解读
 
-- **检索优化：** 利用 RRF 融合 BM25 与 BGE 双路召回，接入本地 Cross-Encoder 精排；在 48 条未参与调参的自建留出问题上，相较 BM25 基线，P@1 从 81.3% 提升至 93.8%，R@3 从 89.6% 提升至 97.9%；支持 Self-RAG 多轮补检与忠实度核验，按离线评测结果控制优化方案的发布。
+- 48 条冻结问题上，原有 RRF + Cross-Encoder 管线相较 BM25 基线，P@1 为 93.8%，R@3 为 97.9%。这项比较衡量完整检索管线，不能归因于某个单独组件。
 
 当前不能写成“RRF 与 CE 每层都有提升”，也不能沿用旧集的忠实度 100% 作为本轮结论。本轮新问题分布与旧集不同，不得把旧集 30.8% 与新集 93.8% 连成提升箭头。
 

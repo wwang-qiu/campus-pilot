@@ -1,4 +1,4 @@
-> 验证状态（2026-12-13）：本文中的历史模型准确率、幻觉率、提升幅度和延迟尚未在当前版本复现，不能直接用于简历。当前结论以 [验证记录](validation.md) 为准。
+> 验证状态：本文中的部分历史模型指标尚未在当前版本复现，不应当作当前结果。当前结论以 [验证记录](validation.md) 为准。
 
 # 15 · 解析、切块、向量化与检索
 
@@ -45,7 +45,7 @@ query
 
 生产路径用开源 Unstructured `partition`，按文件类型分流。支持 `.md` `.pdf` `.docx` `.pptx` `.html` 与常见图片。类目仍按**文件名前缀**映射到 `DocumentCategory`，解析器不负责分类。
 
-Unstructured 在 extra `.[docs]` 里，**不进主依赖**。`APP_ENV=testing` 或未安装 extra：`.md` 走 `chunk_markdown`，其它格式跳过。那不是 OCR，不要写进简历。
+Unstructured 在 extra `.[docs]` 里，**不进主依赖**。`APP_ENV=testing` 或未安装 extra：`.md` 走 `chunk_markdown`，其它格式跳过；该路径不会执行 OCR。
 
 切块之后、embedding 之前清洗：
 
@@ -150,7 +150,7 @@ def build_embedding_provider(settings, *, model=None):
 
 ### 为什么
 
-服务台政策短、中文条款多。bge-base 在 65 条上仅向量 P@1 已到 83.1%。测试禁止下载权重，所以必须有 hash 降级，但降级路径不能写进简历。
+校园政策文本包含较多中文条款。历史 65 条评测中的 bge-base 单路结果见 [`eval/MEASURED.md`](../eval/MEASURED.md)；测试环境不下载权重，使用 hash 降级，不能将该降级结果当作语义检索结果。
 
 ---
 
